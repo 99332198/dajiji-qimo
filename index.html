@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<!-- 单文件离线版：内容、样式、脚本全部内嵌，无外部依赖；单独复制此 HTML 到任意主机即可打开。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大计基期末复习资料｜《计算机与大数据基础》期末复习资料</title>
+<meta name="description" content="大计基期末复习资料：计算机基础、操作系统、WPS表格、数据库SQL；50道单选高频考点、30道典型例题、10道模拟题、60条判断；支持搜索与答题模式。">
+<meta name="keywords" content="大计基,大学计算机基础,计算机与大数据基础,计算机基础,期末复习,WPS表格,数据库,SQL,操作系统">
+<meta name="robots" content="index,follow">
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; padding: 28px 20px 60px;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; color: #1f2933; background: #fff;
+}
+main { max-width: 1120px; margin: 0 auto; }
+h1 { font-size: 30px; text-align: center; color: #12355b; margin: 10px 0 18px; letter-spacing: 1px; }
+h2 { font-size: 23px; color: #12355b; margin: 34px 0 14px; padding-bottom: 6px; border-bottom: 3px solid #2b6cb0; }
+h3 { font-size: 19px; color: #1f4e79; margin: 24px 0 10px; padding-left: 10px; border-left: 5px solid #4299e1; }
+h4 { font-size: 17px; color: #2d3748; margin: 18px 0 8px; }
+p { margin: 10px 0; }
+strong { color: #9b2c2c; font-weight: 700; }
+code {
+  font-family: Consolas, "Cascadia Mono", "SFMono-Regular", Menlo, monospace;
+  font-size: 0.93em; background: #eef3f8; color: #1a365d; padding: 1px 5px; border-radius: 3px;
+  word-break: break-word;
+}
+pre {
+  background: #f6f8fa; border-left: 5px solid #2b6cb0; border-radius: 4px;
+  padding: 12px 14px; overflow-x: auto; margin: 12px 0; line-height: 1.55;
+}
+pre code { background: none; color: #1f2933; padding: 0; font-size: 0.92em; white-space: pre; }
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.95em; }
+th, td { border: 1px solid #b9c6d4; padding: 6px 9px; vertical-align: top; word-break: break-word; }
+th { background: #e8f1fb; color: #12355b; text-align: left; }
+tr:nth-child(even) td { background: #fafcff; }
+ul, ol { margin: 8px 0 8px; padding-left: 28px; }
+li { margin: 4px 0; }
+li > ul, li > ol { margin: 4px 0; }
+blockquote {
+  margin: 12px 0; padding: 8px 14px; background: #f7fafc; border-left: 5px solid #a0aec0; color: #2d3748;
+}
+hr { border: none; border-top: 1px solid #cbd5e0; margin: 24px 0; }
+.toc { border: 1px solid #b9c6d4; background: #f7fbff; padding: 10px 16px; margin: 12px 0 20px; border-radius: 5px; }
+.toc-title { font-weight: 700; color: #12355b; margin-bottom: 4px; }
+.toc ul { list-style: none; padding-left: 0; margin: 0; columns: 2; column-gap: 28px; }
+.toc li { margin: 2px 0; font-size: 14.5px; break-inside: avoid; }
+.toc li.toc-h3 { padding-left: 16px; color: #4a5568; }
+.toc a { color: #2b6cb0; text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+.toolbar {
+  position: sticky; top: 0; z-index: 50; max-width: 1120px; margin: 0 auto 10px;
+  padding: 8px 0; background: rgba(255,255,255,.97); display: flex; gap: 8px;
+  align-items: center; flex-wrap: wrap; border-bottom: 1px solid #e2e8f0;
+}
+.search-box { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; flex: 1; min-width: 280px; }
+.search-box input[type="search"] {
+  flex: 1; min-width: 190px; padding: 7px 10px; border: 1px solid #2b6cb0;
+  border-radius: 4px; font: inherit; font-size: 14px; outline: none;
+}
+.search-box input[type="search"]:focus { box-shadow: 0 0 0 2px #bee3f8; }
+.toolbar button {
+  font-family: inherit; font-size: 14px; padding: 6px 12px; cursor: pointer;
+  border: 1px solid #2b6cb0; background: #fff; color: #2b6cb0; border-radius: 4px;
+}
+.toolbar button:hover { background: #2b6cb0; color: #fff; }
+.toolbar .print-btn { margin-left: auto; }
+.search-status { font-size: 13px; color: #4a5568; min-width: 150px; }
+.search-opt { font-size: 13px; color: #2d3748; white-space: nowrap; user-select: none; }
+.search-opt input { vertical-align: -1px; margin-right: 3px; }
+mark.search-hit { background: #ffe58a; color: inherit; padding: 0 1px; border-radius: 2px; }
+mark.search-hit.active { background: #ff9f43; color: #000; box-shadow: 0 0 0 2px #ffd8a8; }
+.search-hidden { display: none !important; }
+body.hide-answers .answer, body.hide-answers .answer-key { display: none !important; }
+body.hide-answers #toggle-answers { background: #2b6cb0; color: #fff; }
+h1, h2, h3, h4, h5, h6 { scroll-margin-top: 92px; }
+@media (max-width: 720px) {
+  body { font-size: 15px; padding: 16px 12px 40px; }
+  .toc ul { columns: 1; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  th, td { white-space: normal; }
+  .toolbar { align-items: stretch; }
+  .search-box { min-width: 0; width: 100%; }
+  .toolbar .print-btn { margin-left: 0; }
+}
+@media print {
+  @page { size: A4; margin: 14mm 12mm; }
+  body { padding: 0; font-size: 11pt; line-height: 1.55; }
+  .toolbar, .toc { display: none !important; }
+  h1 { font-size: 20pt; }
+  h2 { font-size: 15pt; page-break-after: avoid; }
+  h3 { font-size: 12.5pt; page-break-after: avoid; }
+  table, pre, blockquote { page-break-inside: avoid; }
+  tr { page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <div class="search-box">
+    <input id="search-input" type="search" placeholder="搜索考点、函数、命令、SQL…（Enter 下一个，Esc 清空）" autocomplete="off" aria-label="搜索复习资料">
+    <button id="search-btn" type="button">搜索</button>
+    <button id="prev-btn" type="button">上一个</button>
+    <button id="next-btn" type="button">下一个</button>
+    <button id="clear-btn" type="button">清空</button>
+    <label class="search-opt"><input id="only-matches" type="checkbox">仅看命中</label>
+    <button id="toggle-answers" type="button" title="答题模式：隐藏答案与解析（Alt+A）" aria-pressed="false">隐藏答案</button>
+    <span id="search-status" class="search-status" aria-live="polite">Ctrl/⌘+K 聚焦搜索</span>
+  </div>
+  <button class="print-btn" type="button" onclick="window.print()">打印 / 另存为 PDF</button>
+</div>
+<main>
+<h1 id="sec-1">《计算机与大数据基础》期末复习资料</h1>
+<nav class="toc"><div class="toc-title">目录（点击跳转；打印时自动隐藏）</div><ul><li class="toc-h2"><a href="#sec-2">0. 考前 30 分钟：必背数字与秒杀结论</a></li><li class="toc-h3"><a href="#sec-3">0.1 高频快捷键总表</a></li><li class="toc-h2"><a href="#sec-4">1. 计算机基础（22 分）</a></li><li class="toc-h3"><a href="#sec-5">1.1 计算机的产生、发展与分类</a></li><li class="toc-h3"><a href="#sec-6">1.2 计算机系统的组成与工作原理</a></li><li class="toc-h3"><a href="#sec-7">1.3 计算机中的数据表示与存储</a></li><li class="toc-h3"><a href="#sec-8">1.4 本章必杀陷阱</a></li><li class="toc-h2"><a href="#sec-9">2. 操作系统（16 分）</a></li><li class="toc-h3"><a href="#sec-10">2.1 操作系统概述</a></li><li class="toc-h3"><a href="#sec-11">2.2 Windows 10 基本操作</a></li><li class="toc-h3"><a href="#sec-12">2.3 Linux 操作系统</a></li><li class="toc-h2"><a href="#sec-13">3. WPS 表格（44 分）</a></li><li class="toc-h3"><a href="#sec-14">3.1 基本概念与基本操作</a></li><li class="toc-h3"><a href="#sec-15">3.2 公式与引用</a></li><li class="toc-h3"><a href="#sec-16">3.3 函数（按类别）</a></li><li class="toc-h3"><a href="#sec-23">3.4 数据分析</a></li><li class="toc-h3"><a href="#sec-24">3.5 图表</a></li><li class="toc-h3"><a href="#sec-25">3.6 WPS 必杀陷阱（考前逐条看）</a></li><li class="toc-h2"><a href="#sec-26">4. 数据库（18 分）</a></li><li class="toc-h3"><a href="#sec-27">4.1 数据库系统基本概念</a></li><li class="toc-h3"><a href="#sec-28">4.2 数据模型与 E-R 模型</a></li><li class="toc-h3"><a href="#sec-29">4.3 关系模型与关系运算</a></li><li class="toc-h3"><a href="#sec-30">4.4 SQL 语言</a></li><li class="toc-h3"><a href="#sec-31">4.5 SELECT 查询（核心）</a></li><li class="toc-h3"><a href="#sec-32">4.6 数据库必杀陷阱（考前逐条看）</a></li><li class="toc-h2"><a href="#sec-33">5. 典型例题 30 道（按章节，先做后看答案）</a></li><li class="toc-h3"><a href="#sec-34">5.1 计算机基础（1—8）</a></li><li class="toc-h3"><a href="#sec-35">5.2 操作系统（9—13）</a></li><li class="toc-h3"><a href="#sec-36">5.3 WPS 表格（14—25）</a></li><li class="toc-h3"><a href="#sec-37">5.4 数据库（26—30）</a></li><li class="toc-h2"><a href="#sec-38">6. 教师截图模拟题 10 题（原题级，必须全对）</a></li><li class="toc-h2"><a href="#sec-39">7. 高频判断 60 条（考前自测，逐条过）</a></li><li class="toc-h3"><a href="#sec-40">计算机基础（1—14）</a></li><li class="toc-h3"><a href="#sec-41">操作系统（15—24）</a></li><li class="toc-h3"><a href="#sec-42">WPS 表格（25—46）</a></li><li class="toc-h3"><a href="#sec-43">数据库（47—60）</a></li><li class="toc-h2"><a href="#sec-44">8. 机考执行清单（考前 10 分钟看这一页）</a></li><li class="toc-h2"><a href="#sec-45">9. 附录：大数据基础（课程第 5 章，<strong>不在本次考试范围</strong>，仅作资料库完整性保留）</a></li><li class="toc-h2"><a href="#sec-46">10. 资料索引（查漏用）</a></li></ul></nav>
+<blockquote><p><strong>适用</strong>：2026 秋季期末（学习通机考）。<strong>题型</strong>：50 道单选，每题 2 分，共 100 分，60 分钟，题库随机。<br><strong>分值</strong>：计算机基础 22 + 操作系统 16 + WPS 表格 44 + 数据库 18。<br><strong>范围</strong>：第 1—4 章；计算机网络、信息安全、大数据<strong>不在本次范围</strong>（附录只作保险，时间不够可跳过）。<br><strong>用法</strong>：先背第 0 章“数字与口诀”→ 每章“必背结论 + 陷阱”→ 第 5 章典型例题 → 第 6 章模拟题 → 第 7 章判断自测 → 考前只看第 0、8 章。</p></blockquote>
+<hr>
+<h2 id="sec-2">0. 考前 30 分钟：必背数字与秒杀结论</h2>
+<table><thead><tr><th>项目</th><th>必背</th></tr></thead><tbody>
+<tr><td>第一台电子数字计算机</td><td><strong>ENIAC，1946 年</strong>，电子管，<strong>不能存储程序</strong></td></tr>
+<tr><td>计算机之父</td><td><strong>冯·诺依曼</strong>，提出“存储程序、程序控制”，1946 年</td></tr>
+<tr><td>四代器件</td><td>电子管 → 晶体管 → 中小规模集成电路 → 大规模/超大规模集成电路</td></tr>
+<tr><td>硬件五部分</td><td>运算器、控制器、存储器、输入设备、输出设备</td></tr>
+<tr><td>CPU</td><td><strong>运算器 + 控制器</strong>；主机 = <strong>CPU + 内存</strong></td></tr>
+<tr><td>软件</td><td>系统软件 + 应用软件；<strong>操作系统是最核心的系统软件</strong></td></tr>
+<tr><td>最小存储单位/基本存储单位</td><td>位（bit）/ 字节（Byte，1B=8bit）</td></tr>
+<tr><td>容量换算</td><td>1KB=1024B，1MB=1024KB，1GB=1024MB，1TB=1024GB</td></tr>
+<tr><td>字长</td><td>CPU <strong>一次能同时处理的二进制位数</strong>；不是存储单位</td></tr>
+<tr><td>ASCII</td><td>7 位编码、1 字节存储；<strong>'A'=65，'a'=97，'0'=48</strong>；'A'~'Z' 连续，'a'~'z' 连续</td></tr>
+<tr><td>汉字编码</td><td>国标码、机内码均 <strong>2 字节</strong>；国标码=区位码（区、位各 +32 后转十六进制）；机内码=国标码 + 8080H</td></tr>
+<tr><td>汉字点阵</td><td>一个 16×16 汉字占 16×16/8 = <strong>32B</strong>；24×24 占 <strong>72B</strong></td></tr>
+<tr><td>无符号 n 位最大数</td><td><strong>2ⁿ−1</strong>；8 位最大 255，16 位最大 65535</td></tr>
+<tr><td>WPS 最大行列</td><td><strong>1048576 行 × 16384 列</strong>，最后一列 <strong>XFD</strong></td></tr>
+<tr><td>WPS 默认扩展名</td><td><strong>.et</strong>（兼容 .xlsx/.xls）</td></tr>
+<tr><td>换行/绝对引用切换/查看运算</td><td><strong>Alt+Enter / F4 / F9</strong></td></tr>
+<tr><td>分类汇总前提</td><td><strong>必须先按分类字段排序</strong>（升/降均可）</td></tr>
+<tr><td>高级筛选</td><td>条件区域<strong>同一行是“与”，不同行是“或”</strong></td></tr>
+<tr><td>查找函数</td><td>VLOOKUP 查首列、HLOOKUP 查首行；<strong>TRUE=近似（须升序）、FALSE=精确</strong>；XLOOKUP 默认精确</td></tr>
+<tr><td>图表选择</td><td>比较用柱形图；趋势用折线图；占比用饼图；<strong>变量关系/相关性用散点图</strong></td></tr>
+<tr><td>关系模型</td><td>二维表；E-R 是<strong>概念模型</strong>，不是 DBMS 数据模型</td></tr>
+<tr><td>三类完整性</td><td>实体（主码非空唯一）、参照（外码为空或引用主码）、用户自定义（NOT NULL/UNIQUE/CHECK/DEFAULT）</td></tr>
+<tr><td>SQL 子句顺序</td><td>SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY → LIMIT</td></tr>
+<tr><td>SQL 动词</td><td>定义 CREATE/DROP/ALTER；查询 SELECT；更新 INSERT/UPDATE/DELETE；控制 GRANT/REVOKE</td></tr>
+<tr><td>SQL 统计</td><td>COUNT(*) 统计行数；COUNT(列) 不计 NULL；AVG/SUM 不计 NULL；COUNT(DISTINCT 列) 去重</td></tr>
+<tr><td>连续/不连续选择</td><td>Shift / Ctrl</td></tr>
+<tr><td>同盘拖动/跨盘拖动</td><td>同盘直接拖=移动，<strong>Ctrl 拖=复制</strong>；跨盘直接拖=复制，Shift 拖=移动</td></tr>
+<tr><td>永久删除</td><td><strong>Shift+Delete</strong>（不进回收站）；Delete 进回收站</td></tr>
+<tr><td>任务管理器</td><td><strong>Ctrl+Shift+Esc</strong> 直接打开；Ctrl+Alt+Del 安全界面再选</td></tr>
+</tbody></table>
+<h3 id="sec-3">0.1 高频快捷键总表</h3>
+<table><thead><tr><th>快捷键</th><th>功能</th><th>快捷键</th><th>功能</th></tr></thead><tbody>
+<tr><td>Ctrl+C / X / V</td><td>复制/剪切/粘贴</td><td>Ctrl+Z / Y</td><td>撤销/重做</td></tr>
+<tr><td>Ctrl+A</td><td>全选</td><td>Ctrl+S</td><td>保存</td></tr>
+<tr><td>Ctrl+F / H / G</td><td>查找/替换/定位</td><td>Ctrl+P</td><td>打印</td></tr>
+<tr><td>Ctrl+N / O / W</td><td>新建/打开/关闭</td><td>F2</td><td>重命名</td></tr>
+<tr><td>F5</td><td>刷新（WPS 中也可定位）</td><td>Alt+Enter</td><td>单元格内换行 / 查看属性</td></tr>
+<tr><td>Ctrl+1</td><td>设置单元格格式</td><td>Ctrl+E</td><td>智能填充</td></tr>
+<tr><td>Ctrl+Shift+Enter</td><td>数组公式（旧版）</td><td>Ctrl+;</td><td>输入当前日期</td></tr>
+<tr><td>Ctrl+Shift+;</td><td>输入当前时间</td><td>Ctrl+`</td><td>显示/隐藏公式</td></tr>
+<tr><td>Alt+Tab</td><td>切换窗口</td><td>Win+Tab</td><td>任务视图</td></tr>
+<tr><td>Alt+F4</td><td>关闭当前窗口/程序</td><td>Win+D</td><td>显示桌面</td></tr>
+<tr><td>Win+E</td><td>文件资源管理器</td><td>Win+L</td><td>锁定计算机</td></tr>
+<tr><td>Win+R</td><td>运行</td><td>Win+I</td><td>设置</td></tr>
+<tr><td>Win+Shift+S</td><td>截图（到剪贴板）</td><td>PrintScreen</td><td>全屏截图到剪贴板</td></tr>
+<tr><td>Alt+PrintScreen</td><td>当前活动窗口截图</td><td>Ctrl+Esc</td><td>打开开始菜单</td></tr>
+<tr><td>Ctrl+Space</td><td>中英文输入法切换</td><td>Ctrl+Alt+Del</td><td>安全选项界面</td></tr>
+<tr><td>Ctrl+Shift+Esc</td><td>直接打开任务管理器</td><td>Win+方向键</td><td>窗口贴靠/最大化/最小化</td></tr>
+</tbody></table>
+<p><strong>口诀</strong>：另存打印找替换，全选撤销又重做；F2 改名 F5 刷，Alt+F4 关窗口；Win+E 资源管理器，Win+D 回桌面，Win+L 锁屏，Win+Shift+S 截图。</p>
+<hr>
+<h2 id="sec-4">1. 计算机基础（22 分）</h2>
+<h3 id="sec-5">1.1 计算机的产生、发展与分类</h3>
+<p><strong>1. 产生</strong></p>
+<ul><li><strong>ENIAC</strong>：1946 年，美国，世界上第一台<strong>电子数字计算机</strong>；采用<strong>电子管</strong>；<strong>不能存储程序</strong>，只能存 20 个 10 位十进制数。</li><li><strong>冯·诺依曼</strong>：1946 年提出<strong>存储程序、程序控制</strong>原理，被称为“计算机之父”；现代计算机仍遵循冯·诺依曼体系结构。</li><li>微型计算机诞生于 <strong>20 世纪 70 年代</strong>，核心是微处理器，仍遵循冯·诺依曼结构。</li></ul>
+<p><strong>2. 四代</strong>（按基本电子器件划分）</p>
+<table><thead><tr><th>代</th><th>时间</th><th>核心器件</th></tr></thead><tbody>
+<tr><td>第一代</td><td>1946—1957</td><td><strong>电子管</strong></td></tr>
+<tr><td>第二代</td><td>1958—1964</td><td><strong>晶体管</strong></td></tr>
+<tr><td>第三代</td><td>1965—1971</td><td><strong>中小规模集成电路</strong></td></tr>
+<tr><td>第四代</td><td>1971 至今</td><td><strong>大规模/超大规模集成电路</strong></td></tr>
+</tbody></table>
+<p><strong>3. 发展趋势</strong>：<strong>巨型化、微型化、网络化、智能化</strong>。</p>
+<ul><li>巨型化：速度更快、容量更大、功能更强；</li><li>微型化：体积更小、价格更低；</li><li>网络化：互联互通、信息交换；</li><li>智能化：模拟人的思维判断。</li></ul>
+<p><strong>4. 特点</strong>：运算速度快、计算精度高、有记忆特性、运行高度自动化、可靠性高。<br><strong>5. 应用</strong>：科学计算、数据处理（信息管理）、过程控制、计算机辅助（CAD/CAM/CAT/CAI）、计算机通信、人工智能。<br><strong>6. 分类</strong></p>
+<ul><li>按规模/性能：巨型机、大中型机、小型机、微型机（以及工作站）；</li><li>按用途：通用计算机、专用计算机；</li><li>按处理数据：数字计算机、模拟计算机、混合计算机。</li></ul>
+<p><strong>7. 人工智能</strong>：图灵是奠基人之一；标志性事件“深蓝”“AlphaGo”；里程碑“ChatGPT”“DeepSeek”；研究领域包括机器学习、自然语言处理、计算机视觉、专家系统、机器人等。</p>
+<h3 id="sec-6">1.2 计算机系统的组成与工作原理</h3>
+<p><strong>1. 计算机系统 = 硬件系统 + 软件系统。</strong></p>
+<p><strong>2. 硬件五大部分（冯·诺依曼结构）</strong></p>
+<table><thead><tr><th>部件</th><th>作用</th><th>常考</th></tr></thead><tbody>
+<tr><td>运算器</td><td>算术运算、逻辑运算</td><td>与控制器合称 CPU</td></tr>
+<tr><td>控制器</td><td>取指令、分析指令、发控制信号</td><td>计算机的指挥中心</td></tr>
+<tr><td>存储器</td><td>存放程序和数据</td><td>内存 + 外存</td></tr>
+<tr><td>输入设备</td><td>把外部信息送入计算机</td><td>键盘、鼠标、扫描仪、光笔、数字化仪</td></tr>
+<tr><td>输出设备</td><td>把处理结果送出</td><td>显示器、打印机、音箱</td></tr>
+</tbody></table>
+<ul><li><strong>CPU = 运算器 + 控制器</strong>；<strong>主机 = CPU + 内存</strong>；<strong>外设 = 输入设备 + 输出设备 + 外存</strong>。</li><li><strong>内存（主存）</strong>：与 CPU <strong>直接</strong>交换数据；存正在或将要运行的程序和数据；容量小、速度快。<ul><li><strong>RAM</strong>：随机存取，可读可写，<strong>断电丢失</strong>；</li><li><strong>ROM</strong>：只读，存放固定程序，<strong>断电不丢失</strong>。</li></ul></li><li><strong>外存（辅存）</strong>：硬盘、移动硬盘、U 盘、光盘；容量大、速度慢；<strong>不能与 CPU 直接交换</strong>，必须先调入内存。</li><li><strong>Cache（高速缓存）</strong>：在 CPU 与内存之间，速度比内存快、容量小，用于缓解速度差异。</li><li><strong>总线</strong>：数据总线、地址总线、控制总线；地址总线宽度决定可直接访问的最大内存空间。</li><li><strong>显示器性能指标</strong>：分辨率（如 800×600 表示水平 800 像素、垂直 600 像素）、刷新率、色深等。</li></ul>
+<p><strong>3. CPU 性能指标</strong>：字长、主频（MHz/GHz）、外频、缓存容量、核心数等。</p>
+<ul><li><strong>字长</strong>：CPU 一次能同时处理的二进制位数；字长越长，处理速度一般越快；现代微机以 32/64 位为主。</li><li><strong>主频</strong>：CPU 正常工作时的时钟频率，单位 MHz/GHz。</li></ul>
+<p><strong>4. 软件系统</strong></p>
+<ul><li><strong>系统软件</strong>：控制和协调计算机及外部设备、支持应用软件开发和运行的软件。包括：<ul><li><strong>操作系统</strong>（Windows、Linux、UNIX、macOS、Android、iOS、鸿蒙等）；</li><li>数据库管理系统（Access、SQL Server、Oracle、DB2、MySQL、SQLite 等）；</li><li>语言处理程序（编译程序、解释程序、汇编程序等）；</li><li>各种服务程序。</li></ul></li><li><strong>应用软件</strong>：为具体应用需求设计的软件，如 WPS Office、Office、SPSS、Photoshop、AutoCAD、浏览器、QQ、微信等。</li></ul>
+<p><strong>5. 程序设计语言</strong></p>
+<table><thead><tr><th>语言</th><th>特点</th><th>是否翻译</th></tr></thead><tbody>
+<tr><td>机器语言</td><td>0/1 指令，面向机器，直接执行</td><td>不需要</td></tr>
+<tr><td>汇编语言</td><td>用助记符表示机器指令（ADD、MOV）</td><td>需汇编程序翻译</td></tr>
+<tr><td>高级语言</td><td>面向问题、通用性和可移植性好（C、Java、Python）</td><td>需编译或解释</td></tr>
+</tbody></table>
+<ul><li><strong>编译方式</strong>：源程序 → 编译程序 → 目标程序 → 链接 → 可执行程序；<strong>生成目标程序</strong>，执行时不再翻译。</li><li><strong>解释方式</strong>：解释程序<strong>边解释边执行</strong>，<strong>不生成目标程序</strong>；效率通常低于编译。</li><li>源程序：用高级语言或汇编语言编写的程序；目标程序：翻译后的机器语言程序。</li><li><strong>指令 = 操作码 + 操作数（地址码）</strong>；所有程序最终都要变成<strong>机器语言指令</strong>才能执行；一台计算机全部指令的集合称为<strong>指令系统</strong>。</li></ul>
+<p><strong>6. 工作原理</strong></p>
+<ul><li><strong>存储程序</strong>：程序和数据先送入内存；CPU 从内存取指令 → 分析 → 执行 → 取下一条，自动逐条执行。</li><li>任何程序必须<strong>先装入内存</strong>才能运行；程序和数据在内存中均以二进制形式存放。</li><li><strong>计算机内部采用二进制</strong>的原因：物理器件易实现两种稳定状态、运算规则简单、可靠性高、便于逻辑设计。</li></ul>
+<h3 id="sec-7">1.3 计算机中的数据表示与存储</h3>
+<p><strong>1. 进位计数制</strong></p>
+<ul><li>二进制：0、1，逢二进一；八进制：0—7，逢八进一；十六进制：0—9、A—F，逢十六进一。</li><li><strong>R 进制 → 十进制</strong>：按权展开求和。例：  <br>(111011)₂ = 32+16+8+2+1 = <strong>59</strong>；<br>(413)₈ = 4×8²+1×8+3 = <strong>267</strong>；<br>(1A8F)₁₆ = 1×16³+10×16²+8×16+15 = <strong>6799</strong>。</li><li><strong>十进制整数 → R 进制</strong>：除 R 取余，余数<strong>倒序</strong>排列。例：59 → 二进制 111011，八进制 73，十六进制 3B。</li><li><strong>十进制小数 → R 进制</strong>：乘 R 取整，整数部分<strong>正序</strong>排列，直到小数部分为 0 或达到精度。</li><li><strong>二 ↔ 八</strong>：3 位一组；<strong>二 ↔ 十六</strong>：4 位一组；八 ↔ 十六可经二进制中转。</li><li>常用：101.011₂ = 5.375；2D₁₆ = 101101₂ = 45₁₀；47₈ = 100111₂ = 39₁₀。</li></ul>
+<p><strong>2. 二进制运算与范围</strong></p>
+<ul><li>加法“逢二进一”，减法“借一当二”。</li><li>n 位无符号二进制最大数：<strong>2ⁿ−1</strong>；8 位最大 <strong>255</strong>，16 位最大 <strong>65535</strong>。</li><li>8 位原码（最高位符号位，0 正 1 负）：+127 = 01111111，−127 = 11111111；原码有 +0、−0 两种零。</li><li>补充：8 位补码范围 <strong>−128 ~ +127</strong>；正数三码相同，负数补码 = 反码 + 1。</li></ul>
+<p><strong>3. 字符编码</strong></p>
+<ul><li><strong>ASCII</strong>：美国信息交换标准代码；7 位编码，<strong>1 字节存储</strong>（最高位 0）；共 128 个字符。<ul><li>'A'=65，'a'=97，'0'=48；'A'~'Z' 65~90，'a'~'z' 97~122，'0'~'9' 48~57；空格 32。</li><li>大小写字母相差 <strong>32</strong>；数字字符与对应数值相差 <strong>48</strong>。</li></ul></li><li><strong>汉字编码</strong>：<ul><li><strong>GB2312-80</strong>：收录 <strong>6763 个汉字 + 682 个非汉字图形字符</strong>；每个汉字 <strong>2 字节</strong>。</li><li><strong>GBK</strong>：在 GB2312 基础上扩展，<strong>20902 个汉字</strong>；变长编码，英文 1 字节、汉字 2 字节。</li><li><strong>UTF-8</strong>：国际化变长编码，能表示世界上几乎所有字符。</li><li><strong>区位码</strong>：区号、位号各为 1~94 的十进制数（94×94 个位置）。</li><li><strong>国标码 = 区位码（区、位分别 +32 后写成十六进制）</strong>；<strong>机内码 = 国标码 + 8080H</strong>（两个字节最高位均置 1）。</li><li>例：“啊”区位码 1601 → 区 16+32=48=30H，位 01+32=33=21H → 国标码 <strong>3021H</strong> → 机内码 <strong>B0A1H</strong>。</li><li>例：区位码 2211 → 区 22+32=54=36H，位 11+32=43=2BH → 国标码 362BH → 机内码 <strong>B6ABH</strong>。</li><li><strong>陷阱</strong>：区位码是十进制，不能直接把它当十六进制加 2020H；必须先区、位各加 32 再转十六进制。2211 → 国标码 362BH → 机内码 B6ABH。</li><li><strong>字形码</strong>：汉字点阵；点阵字节数 = 行数×列数÷8。16×16 一个汉字占 32B；24×24 占 72B；输出“中国”16×16 点阵占 2×32=64B。</li><li>汉字处理流程：输入码（外码）→ 国标码 → 机内码（存储/处理）→ 字形码（输出）。</li></ul></li></ul>
+<p><strong>4. 存储单位</strong></p>
+<ul><li><strong>位（bit）</strong>：最小单位，0 或 1。</li><li><strong>字节（Byte）</strong>：基本存储单位，1B = 8bit。</li><li>1KB = 2¹⁰ B = 1024B；1MB = 2²⁰ B = 1024KB；1GB = 2³⁰ B = 1024MB；1TB = 2⁴⁰ B = 1024GB。</li><li><strong>字长</strong>是 CPU 一次处理的二进制位数，<strong>不是存储单位</strong>。</li></ul>
+<h3 id="sec-8">1.4 本章必杀陷阱</h3>
+<ol><li><strong>ENIAC 不能存储程序</strong>；现代计算机遵循冯·诺依曼“存储程序、程序控制”原理。</li><li><strong>CPU 不等于主机</strong>：主机 = CPU + 内存；外存不属于主机。</li><li><strong>外存不能直接与 CPU 交换数据</strong>，必须先调入内存。</li><li><strong>RAM 断电丢失、ROM 不丢失</strong>；硬盘、U 盘断电不丢失。</li><li><strong>字长不是容量单位</strong>；“字节”才是基本存储单位。</li><li><strong>ASCII 是 7 位编码、占 1 字节</strong>（不是 7 字节，也不是 8 位编码）。'a'−'A'=32，'9'−'0'=9。</li><li><strong>汉字国标码、机内码各 2 字节</strong>；UTF-8 汉字通常 3 字节，GBK 汉字 2 字节。</li><li><strong>点阵字节数要除以 8</strong>：16×16=256 位=32 字节，不是 256 字节。</li><li><strong>编译生成目标程序，解释不生成</strong>。</li><li><strong>机器语言直接被计算机执行</strong>，汇编和高级语言都必须翻译。</li><li>数值范围：8 位无符号 0~255；8 位原码 −127~+127；8 位补码 −128~+127。</li><li>1KB=1024B，不是 1000B；但硬盘厂商标称可能用 1000，考试按 1024。</li></ol>
+<hr>
+<h2 id="sec-9">2. 操作系统（16 分）</h2>
+<h3 id="sec-10">2.1 操作系统概述</h3>
+<p><strong>1. 定义</strong>：操作系统（OS）是计算机系统中最核心的<strong>系统软件</strong>；它管理和控制计算机的硬件、软件资源，合理组织工作流程，并为用户提供交互界面。</p>
+<p><strong>2. 五大功能</strong></p>
+<ul><li><strong>进程管理</strong>（处理机管理）：多任务、进程调度、并发控制；</li><li><strong>内存管理</strong>：分配、回收、保护、共享；</li><li><strong>文件管理</strong>：文件/目录的存储、组织、读写；</li><li><strong>设备管理</strong>：通过驱动程序管理输入/输出设备；</li><li><strong>作业管理</strong>：提供用户与操作系统的交互界面（命令行、图形界面）。</li></ul>
+<p><strong>3. 分类</strong></p>
+<ul><li>按用途：桌面（Windows、macOS）、服务器（Linux、Unix）、嵌入式（Android、VxWorks 等）；</li><li>按界面：命令行（DOS）、图形界面（Windows）；</li><li>按许可：开源（Linux）与专有（Windows）；</li><li>按用户数/任务数：单用户单任务、单用户多任务、多用户多任务等。</li></ul>
+<p><strong>4. 常见操作系统</strong></p>
+<ul><li>Windows：微软；macOS：苹果；UNIX：AT&amp;T 贝尔实验室，多用户多任务；Linux：开源、类 UNIX，多用户多任务多 CPU；Android：Google，基于 Linux 内核；iOS：苹果，iPhone/iPad。</li><li><strong>Linux 与 Windows</strong>：Windows 界面友好、个人电脑常用；Linux 开源、安全、稳定、高效，服务器常用。</li></ul>
+<h3 id="sec-11">2.2 Windows 10 基本操作</h3>
+<p><strong>1. 桌面、任务栏、开始菜单</strong></p>
+<ul><li><strong>桌面</strong>：启动后看到的主屏幕区域；包含背景、图标、开始按钮、任务栏等。</li><li><strong>任务栏</strong>：默认在屏幕底部；由开始按钮、搜索栏、快速启动区、活动任务区、系统托盘区等组成。</li><li><strong>开始菜单</strong>：左/中是应用列表，右侧可固定磁贴；打开方式：单击开始按钮、按 Win 键、<strong>Ctrl+Esc</strong>。</li><li><strong>桌面显示按钮</strong>：任务栏最右端竖条，可快速显示桌面。</li><li><strong>睡眠</strong>：显示器关闭、风扇停止、耗电极少，<strong>内存仍供电保持工作</strong>；关机：关闭程序、Windows 和电源；重启：重新启动。</li></ul>
+<p><strong>2. 窗口与对话框</strong></p>
+<ul><li>窗口组成：标题栏、菜单栏/功能区、地址栏、导航窗格、内容显示区、滚动条、状态栏、控制按钮。</li><li>对话框<strong>不能调整大小</strong>；常用控件：命令按钮、文本框、下拉列表、组合框、复选框、单选按钮、微调器、选项卡。</li><li>活动窗口（前台）只有一个；可用 <strong>Alt+Tab</strong> 切换，<strong>Win+Tab</strong> 打开任务视图；右击任务栏空白处可层叠/堆叠/并排窗口。</li><li>关闭窗口：右上角“×”或 <strong>Alt+F4</strong>；最小化/最大化/还原按钮。</li></ul>
+<p><strong>3. 文件与文件夹</strong></p>
+<ul><li>文件：有名称的一组相关信息的集合；格式 <strong>文件名.扩展名</strong>，扩展名表示类型（.txt 文本、.exe 可执行、.bmp 图像等）。</li><li>文件名可用汉字、字母、数字、空格、下划线、部分符号；<strong>不能包含</strong> <code>\ / : * ? " &lt; &gt; |</code> 这 9 个字符；Windows 文件名最长 <strong>255 个字符</strong>。</li><li>文件夹：组织和管理文件的容器；文件和文件夹形成<strong>树形结构</strong>。</li><li><strong>根文件夹</strong>：<code>C:\</code>、<code>D:\</code> 等；路径用反斜杠 <code>\</code> 分隔；如 <code>C:\Windows\System32</code>。</li><li><strong>通配符</strong>：<code>*</code> 任意多个字符，<code>?</code> 任意<strong>一个</strong>字符。例：<code>*.txt</code> 所有文本文件；<code>a?b</code> 匹配 aab、acb。</li><li>文件/文件夹属性：<strong>只读</strong>（不能修改）、<strong>隐藏</strong>（不显示）；查看隐藏文件要在“查看”中勾选“隐藏的项目”。</li><li>显示扩展名：文件资源管理器“查看”选项卡勾选“文件扩展名”。</li><li><strong>剪贴板</strong>：内存中的一块区域，暂存复制/剪切的内容；粘贴后内容仍保留，可多次粘贴。</li><li><strong>回收站</strong>：硬盘上的特殊文件夹；Delete 删除的文件在此可还原；<strong>Shift+Delete 永久删除</strong>，不进回收站；清空回收站不可恢复。</li></ul>
+<p><strong>4. 选择、复制、移动、删除</strong></p>
+<ul><li>单选：单击；连续多选：<strong>Shift</strong>；不连续多选：<strong>Ctrl</strong>；全选：Ctrl+A。</li><li>复制：Ctrl+C → Ctrl+V；移动：Ctrl+X → Ctrl+V；也可用“主页”选项卡或右键菜单。</li><li>鼠标拖动：<ul><li><strong>同一磁盘</strong>：直接拖动 = <strong>移动</strong>；按住 <strong>Ctrl</strong> 拖动 = <strong>复制</strong>；</li><li><strong>不同磁盘</strong>：直接拖动 = <strong>复制</strong>；按住 <strong>Shift</strong> 拖动 = <strong>移动</strong>。</li></ul></li><li>删除：Delete → 回收站；Shift+Delete → 永久删除；回收站中“还原”到原位置。</li><li>搜索：可在搜索框输入文件名或内容；<code>*</code>、<code>?</code> 通配。</li><li>打开文件资源管理器：<strong>Win+E</strong>、开始菜单搜索“文件资源管理器”、右击开始按钮。</li></ul>
+<p><strong>5. 应用程序管理</strong></p>
+<ul><li>安装：光盘/U 盘自动播放、官网下载安装包、Microsoft Store 等。</li><li>卸载：设置 → 应用 → 应用和功能；控制面板 → 程序和功能/卸载程序。</li><li><strong>任务管理器</strong>：查看进程、性能、启动项、服务；结束无响应程序；打开方式：<strong>Ctrl+Shift+Esc</strong> 直接打开，或 Ctrl+Alt+Del → 任务管理器，或右击任务栏空白处。</li><li>控制面板：系统设置、用户账户、添加/删除程序、辅助功能等。</li><li>“计算机—属性”：查看处理器、内存、操作系统版本等配置。</li></ul>
+<p><strong>6. 磁盘管理与附件</strong></p>
+<ul><li><strong>磁盘清理</strong>：删除临时文件、旧更新文件等，释放磁盘空间。</li><li><strong>磁盘碎片整理/优化驱动器</strong>：重新排列文件碎片，使文件连续存放，提高机械硬盘访问速度；Windows 10 对 <strong>SSD</strong> 主要执行“优化”（TRIM），不要频繁做碎片整理。</li><li>附件：记事本（纯文本，.txt）、写字板（图文混排）、画图（图片编辑）、计算器（标准/科学/程序员等模式）、截图工具。</li><li><strong>Win+Shift+S</strong> 截图 → 到剪贴板 → Ctrl+V 粘贴。</li></ul>
+<p><strong>7. Windows 常用快捷键</strong>（见第 0 章总表；最常考：Win+E、Win+D、Win+L、Alt+Tab、Alt+F4、Ctrl+Shift+Esc、Shift+Delete、Ctrl+Shift+N 新建文件夹、Alt+Enter 属性、F2 重命名、F5 刷新）。</p>
+<h3 id="sec-12">2.3 Linux 操作系统</h3>
+<p><strong>1. 基本特点</strong></p>
+<ul><li>开源、免费、多用户、多任务、多进程、多 CPU；稳定性、安全性高；网络服务完善；大量用于服务器。</li><li>Linux 有众多发行版，但都使用 <strong>Linux 内核</strong>；UNIX 是 Linux 的前身/思想来源。</li></ul>
+<p><strong>2. 登录与 Shell</strong></p>
+<ul><li>终端/命令行：Linux 命令区分大小写；命令、参数、路径之间用空格分隔。</li><li><strong>SSH</strong>：安全外壳协议，用于加密远程登录。格式：<code>ssh 用户名@服务器地址 -p 端口号</code>，再输入密码。</li><li>提示符中：<code>~</code> 表示当前用户主目录；<code>.</code> 表示当前目录；<code>..</code> 表示上级目录；<code>/</code> 表示根目录。</li><li>路径：以 <code>/</code> 开头是绝对路径；不以 <code>/</code> 开头是相对路径。</li></ul>
+<p><strong>3. 常用命令（必背）</strong></p>
+<table><thead><tr><th>命令</th><th>作用</th><th>关键写法/例子</th></tr></thead><tbody>
+<tr><td><code>pwd</code></td><td>显示当前工作目录</td><td><code>pwd</code></td></tr>
+<tr><td><code>ls</code></td><td>列出目录内容</td><td><code>ls</code>、<code>ls 路径</code>、<code>ls -l</code></td></tr>
+<tr><td><code>cd</code></td><td>切换当前目录</td><td><code>cd /</code> 到根目录；<code>cd</code> 回主目录；<code>cd ..</code> 回上级；<code>cd 目录名</code></td></tr>
+<tr><td><code>mkdir</code></td><td>创建目录</td><td><code>mkdir a</code>；<code>mkdir -p a/b/c</code> 递归创建多级目录</td></tr>
+<tr><td><code>touch</code></td><td>创建空文件（或更新时间戳）</td><td><code>touch abc.txt</code></td></tr>
+<tr><td><code>cp</code></td><td>复制文件/目录</td><td><code>cp 源 目标</code>；<code>cp *.py ~/mypython/</code>；复制目录用 <code>cp -r</code></td></tr>
+<tr><td><code>mv</code></td><td>移动/重命名</td><td><code>mv b01.dat ../a</code>；<code>mv 旧名 新名</code></td></tr>
+<tr><td><code>rm</code></td><td>删除文件/目录</td><td><code>rm 文件</code>；<code>rm -rf 目录</code>；<code>-i</code> 提示确认，<code>-f</code> 强制</td></tr>
+<tr><td><code>cat</code></td><td>显示文件内容</td><td><code>cat sum.py</code></td></tr>
+<tr><td><code>date</code></td><td>显示日期时间</td><td><code>date</code></td></tr>
+<tr><td><code>cal</code></td><td>显示日历</td><td><code>cal</code></td></tr>
+<tr><td><code>clear</code></td><td>清屏</td><td><code>clear</code></td></tr>
+<tr><td><code>logout</code></td><td>退出登录</td><td><code>logout</code></td></tr>
+<tr><td><code>vi</code></td><td>文本编辑器</td><td><code>vi sum.py</code></td></tr>
+</tbody></table>
+<ul><li>例：进入根目录 <code>cd /</code>；查看根目录 <code>ls</code>；查看当前路径 <code>pwd</code>；回主目录 <code>cd</code>；回上级 <code>cd ..</code>；创建学号目录 <code>mkdir 42401234</code>；进入 <code>cd 42401234</code>。</li><li>例：当前目录所有 <code>.py</code> 文件复制到主目录下 mypython：<code>cp *.py ~/mypython/</code>。</li><li>例：删除 a 目录及其中所有内容：<code>rm -rf a</code>；删除当前目录所有内容：<code>rm -rf *</code>（危险）。</li><li><strong>注意</strong>：<code>rm</code> 删除后不进入回收站，慎用 <code>-rf</code>；删除目录必须加 <code>-r</code>（课程要求 <code>-rf</code>）；<code>cp</code> 复制目录也要 <code>-r</code>。</li></ul>
+<p><strong>4. vi 编辑器</strong></p>
+<ul><li>三种模式：<strong>命令模式</strong>（打开时默认）、<strong>输入模式</strong>（按 <code>i</code> 进入）、<strong>末行模式</strong>（按 <code>Esc</code> 回命令模式后输入 <code>:</code>）。</li><li>基本操作：<ul><li><code>i</code>：进入输入模式，开始输入；</li><li><code>Esc</code>：回到命令模式；</li><li><code>:w</code> 保存；<code>:q</code> 退出；<code>:q!</code> 不保存强制退出；<code>:wq</code> 保存并退出；<code>:x</code> 保存并退出。</li></ul></li><li>例：<code>vi sum.py</code> → 按 <code>i</code> 输入代码 → <code>Esc</code> → <code>:wq</code> 保存退出 → <code>cat sum.py</code> 查看。</li></ul>
+<p><strong>5. Linux 易错点</strong></p>
+<ol><li><code>cd</code> 不带参数 = 回主目录；<code>cd /</code> = 根目录；<code>cd ..</code> = 上一级；三者别混。</li><li><code>mkdir</code> 建多级目录要 <code>-p</code>；<code>rm</code> 删目录要 <code>-r</code>；<code>cp</code> 复制目录要 <code>-r</code>。</li><li>Linux <strong>区分大小写</strong>；Windows 文件名通常不区分大小写。</li><li><code>mv</code> 既可移动也可重命名（同一目录内改文件名）；<code>cp</code> 是复制，原文件保留。</li><li><code>touch</code> 创建的是<strong>空文件</strong>；<code>cat</code> 只显示内容，不编辑。</li><li><code>logout</code> 退出登录，不是关机；<code>clear</code> 只清屏，不删除任何内容。</li><li>路径分隔符：Windows 用 <code>\</code>，Linux 用 <code>/</code>；Linux 根目录是 <code>/</code>。</li><li><code>rm -rf</code> 不进回收站；不要对 <code>/</code> 或不确定路径使用。</li></ol>
+<hr>
+<h2 id="sec-13">3. WPS 表格（44 分）</h2>
+<h3 id="sec-14">3.1 基本概念与基本操作</h3>
+<p><strong>1. 工作簿、工作表、单元格</strong></p>
+<ul><li><strong>工作簿</strong>：一个 WPS 表格文件；WPS 默认扩展名 <strong>.et</strong>，也支持 .xlsx、.xls、.csv 等。</li><li><strong>工作表</strong>：工作簿中的一张表，默认 Sheet1、Sheet2……；一个工作簿可有多张工作表。</li><li><strong>单元格</strong>：工作表中存储数据的最小单位，由<strong>列标+行号</strong>标识（如 A1、C5）；当前选中的单元格叫活动单元格。</li><li>行号 1~1048576；列标 A~XFD（共 <strong>16384 列</strong>）。</li><li>区域表示：A1:C5（冒号为连续区域），A1,C3（逗号为分离单元格），整列 A:A，整行 1:1。</li></ul>
+<p><strong>2. 界面</strong></p>
+<ul><li>标题栏、菜单/选项卡、功能区、名称框、编辑栏（fx）、工作区、行标列标、工作表标签、状态栏。</li><li>名称框显示当前单元格地址，可输入地址快速定位；编辑栏显示/编辑当前单元格内容或公式。</li></ul>
+<p><strong>3. 工作簿与工作表操作</strong></p>
+<ul><li>新建、打开、保存、另存为、关闭；Ctrl+N/O/S/W。</li><li>插入工作表、重命名（双击标签）、删除、移动/复制工作表、隐藏/取消隐藏、更改标签颜色。</li><li>右击工作表标签可插入、删除、重命名、移动或复制、保护工作表。</li></ul>
+<p><strong>4. 行、列、单元格操作</strong></p>
+<ul><li>设置行高/列宽；插入/删除行/列；隐藏/取消隐藏行/列。</li><li>插入/删除单元格：右击 → 插入/删除，选择“活动单元格右移/下移/整行/整列”。</li><li>合并及居中：合并后只保留左上角单元格内容；合并单元格不利于排序、筛选、分类汇总，数据表尽量避免。</li><li>选定：单击；单击行号/列标选整行/整列；Ctrl 选不连续；Shift 选连续；Ctrl+A 全选；名称框输入区域。</li><li>复制/剪切/粘贴；<strong>选择性粘贴</strong>：全部、公式、数值、格式、批注、列宽、转置、跳过空单元、运算（加/减/乘/除）。</li><li>格式刷：单击用一次，双击可连续使用；Esc 取消。</li></ul>
+<p><strong>5. 数据类型</strong></p>
+<table><thead><tr><th>类型</th><th>说明</th><th>默认对齐</th></tr></thead><tbody>
+<tr><td>数值型</td><td>整数、小数、分数、科学计数、百分数；可参与算术运算</td><td>右对齐</td></tr>
+<tr><td>文本型</td><td>汉字、字母、符号、数字字符串；不能直接参与算术运算</td><td>左对齐</td></tr>
+<tr><td>日期时间型</td><td>日期、时间；本质是数值序列</td><td>右对齐</td></tr>
+<tr><td>逻辑型</td><td>TRUE/FALSE</td><td>居中</td></tr>
+<tr><td>错误值</td><td>#DIV/0!、#VALUE!、#REF!、#NAME?、#NUM!、#N/A、#NULL!</td><td>居中</td></tr>
+</tbody></table>
+<ul><li>文本型数字：先输入英文单引号 <code>'</code>，如 <code>'001</code>；或以文本格式输入。</li><li>日期分隔符用 <code>/</code> 或 <code>-</code>，时间用 <code>:</code>；输入 <code>Ctrl+;</code> 当前日期、<code>Ctrl+Shift+;</code> 当前时间。</li><li>一个单元格内换行：<strong>Alt+Enter</strong>；单元格内最多 32767 个字符（了解）。</li></ul>
+<p><strong>6. 填充</strong></p>
+<ul><li>拖动填充柄（单元格右下角小方块）：<ul><li>单个数字直接拖：一般复制；<strong>按住 Ctrl 拖</strong>：递增生成序列（教师总结：对数字递增 1 按 Ctrl 拖）；</li><li>先输入两个有规律的数，选中后拖动：默认按等差生成序列；等比序列需用“开始 → 填充 → 序列 → 等比”；</li><li>日期、星期、月份等内置序列可直接拖出；</li><li>文本+数字（如“第1组”）可拖出递增。</li></ul></li><li><strong>开始 → 填充 → 序列</strong>：可设置等差、等比、日期、自动填充，指定步长和终止值。</li><li><strong>Ctrl+E 智能填充</strong>：根据示例自动拆分/合并/提取。</li><li>自定义序列：文件 → 选项 → 自定义序列（了解）。</li><li>填充方向：向下/右递增，向上/左递减（序列）。</li></ul>
+<p><strong>7. 数据验证（数据有效性）</strong></p>
+<ul><li>位置：数据 → 数据验证/有效性。</li><li>作用：限制输入类型、范围、列表，输入非法时拒绝并提示。</li><li>例：设置下拉列表“成都、重庆、西安”：数据验证 → 允许“序列” → 来源输入 <code>成都,重庆,西安</code>（<strong>英文逗号</strong>分隔）。</li><li>可设置输入提示、出错警告（停止/警告/信息）；可圈释无效数据。</li></ul>
+<p><strong>8. 单元格格式</strong></p>
+<ul><li><strong>Ctrl+1</strong> 或右键 → 设置单元格格式。</li><li>数字：数值（小数位数、千分位）、货币、会计专用、百分比、分数、科学计数、文本、日期、时间、自定义。</li><li>对齐：水平/垂直对齐、自动换行、合并单元格、文字方向、缩进。</li><li>字体、边框、填充、保护（锁定/隐藏）。</li><li><strong>条件格式</strong>：开始 → 条件格式；满足条件自动设置格式（大于/小于、数据条、色阶、图标集、重复值、公式规则）。</li><li>格式刷复制格式；清除格式。</li></ul>
+<p><strong>9. 冻结窗格</strong></p>
+<ul><li>视图 → 冻结窗格。</li><li>冻结首行/首列；冻结多行多列：先选中要冻结区域的<strong>下一行第一列</strong>（如冻结前 2 行和 A 列，选中 B3），再“冻结拆分窗格”。</li><li>取消冻结：视图 → 冻结窗格 → 取消冻结窗格。</li></ul>
+<p><strong>10. 数据保护</strong></p>
+<ul><li>单元格“锁定”“隐藏”属性本身不生效，必须<strong>审阅 → 保护工作表</strong>后才生效。</li><li>锁定：不能编辑；隐藏：编辑栏不显示公式；可在保护时设置允许的操作（选、排序、筛选等）。</li><li>保护工作簿结构：防止增删工作表、移动工作表等。</li><li>保护密码要记牢，忘记无法轻易恢复。</li></ul>
+<p><strong>11. 查找、替换、定位</strong></p>
+<ul><li><strong>Ctrl+F</strong> 查找；<strong>Ctrl+H</strong> 替换；<strong>Ctrl+G</strong> 或 <strong>F5</strong> 定位。</li><li>查找范围：工作表/工作簿；搜索：行/列；匹配：区分大小写、单元格匹配、整个单元格内容；通配符 <code>*</code>、<code>?</code>、<code>~</code>。</li><li>定位条件：空值、常量、公式、批注、条件格式等。</li><li><strong>易错</strong>：Ctrl+P 是打印，不是定位。</li></ul>
+<h3 id="sec-15">3.2 公式与引用</h3>
+<p><strong>1. 公式</strong></p>
+<ul><li>以等号 <code>=</code> 开头；由常量、单元格引用、函数、运算符组成。</li><li>运算符优先级（高→低）：引用运算符（:、空格、,）→ 负号 → 百分号 → 乘方 <code>^</code> → 乘除 <code>* /</code> → 加减 <code>+ -</code> → 文本连接 <code>&amp;</code> → 比较运算 <code>= &lt; &gt; &lt;= &gt;= &lt;&gt;</code>。</li><li>括号优先；同级从左到右。</li><li>文本连接：<code>&amp;</code>；文本数字参与算术时可能自动转换，如 <code>"12"+34=46</code>，<code>"4"+"5"=9</code>；但 <code>"abc"+1</code> 会 #VALUE!。</li><li>比较运算返回 TRUE/FALSE；Excel/WPS 中 TRUE&gt;FALSE。</li><li>公式中的文本、日期、函数名、标点必须用<strong>英文半角</strong>；文本字符串用英文双引号 <code>""</code>。</li><li>输入公式后按 Enter；编辑栏可查看/修改；<strong>F9</strong> 可计算选中公式片段并查看结果（按 Esc 退出）。</li></ul>
+<p><strong>2. 单元格引用</strong></p>
+<ul><li><strong>相对引用</strong>：A1；公式复制时，行列随位置相对偏移。</li><li><strong>绝对引用</strong>：$A$1；复制时行列都不变。</li><li><strong>混合引用</strong>：$A1（列绝对、行相对）或 A$1（列相对、行绝对）；有 <code>$</code> 的部分不变，无 <code>$</code> 的部分变。</li><li><strong>F4</strong> 在四种状态间切换：A1 → $A$1 → A$1 → $A1 → A1。</li><li>跨工作表引用：<code>Sheet2!A1</code>；带空格的工作表名：<code>'销售 表'!A1</code>。</li><li>同工作簿多表/区域：<code>Sum(Sheet1:Sheet3!A1)</code>（了解）。</li><li>引用其他工作簿：<code>[文件名.xlsx]Sheet1!A1</code>。</li><li><strong>名称</strong>：公式 → 定义名称；可用名称代替区域，便于阅读。</li><li><strong>复制公式</strong>：相对地址按“行差、列差”偏移；绝对地址不变。经典例：<ul><li>E4 公式 <code>=C4*D4*(1-$D$2)</code>，复制到 E5 变为 <code>=C5*D5*(1-$D$2)</code>。</li><li>九九表：B3 公式 <code>=$A3*B$2</code>，向右/向下复制时行/列按混合引用变化。</li><li>若需要固定区域（如 RANK、VLOOKUP 查找表），必须加 <code>$</code>。</li></ul></li></ul>
+<p><strong>3. 数组公式（旧版写法）</strong></p>
+<ul><li>输入后按 <strong>Ctrl+Shift+Enter</strong>，公式两端出现 <code>{}</code>。</li><li>例：利润平均值 <code>{=AVERAGE(C2:C11-B2:B11)}</code>；总市值 <code>{=SUM(A2:A10*B2:B10)}</code>。</li><li>条件计数：<code>{=SUM((A2:A10&lt;5)*1)}</code>。</li><li>多条件计数：<code>{=SUM((条件1)*(条件2)*1)}</code>。</li><li>条件求和：<code>{=SUM((条件1)*(条件2)*汇总区域)}</code>。</li><li>统计现价低于 5 元的流通总市值：<code>{=SUM((D2:D11&lt;5)*F2:F11)}</code>。</li><li>现代 WPS 支持动态数组，可不再按三键；但考试按教材出现 <code>{}</code> 即数组公式。</li></ul>
+<p><strong>4. 常见错误值</strong></p>
+<table><thead><tr><th>错误值</th><th>原因</th></tr></thead><tbody>
+<tr><td><code>#DIV/0!</code></td><td>除数为 0 或引用了空单元格作除数</td></tr>
+<tr><td><code>#VALUE!</code></td><td>参数类型不对（文本参与算术、日期格式错误等）</td></tr>
+<tr><td><code>#REF!</code></td><td>引用无效（被删除的单元格/列，或 VLOOKUP 列号超出范围）</td></tr>
+<tr><td><code>#NAME?</code></td><td>函数名/名称拼错，文本未加引号</td></tr>
+<tr><td><code>#NUM!</code></td><td>数值参数超出范围（如 SQRT 负数、日期无效）</td></tr>
+<tr><td><code>#N/A</code></td><td>查找不到匹配值（VLOOKUP/HLOOKUP/MATCH 精确查找失败）</td></tr>
+<tr><td><code>#NULL!</code></td><td>区域交集为空（空格运算符用错）</td></tr>
+</tbody></table>
+<ul><li><code>IFERROR(公式, 出错时返回值)</code> 可屏蔽错误（补充）。</li><li><code>#N/A</code> 与“找不到”对应；查找函数找不到时先检查 FALSE/0 是否用了精确匹配、查找值是否在首列/首行、是否有空格。</li></ul>
+<h3 id="sec-16">3.3 函数（按类别）</h3>
+<blockquote><p>函数写法：<code>=函数名(参数1,参数2,…)</code>；函数名不区分大小写；参数用英文逗号；文本用英文双引号；可选参数用 <code>[ ]</code> 表示，不输入方括号。</p></blockquote>
+<h4 id="sec-17">3.3.1 数学函数</h4>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能/例</th><th>陷阱</th></tr></thead><tbody>
+<tr><td>MOD</td><td><code>MOD(number,divisor)</code></td><td>求余数；<code>MOD(3,2)=1</code>；<code>MOD(A2,2)</code> 判断奇偶</td><td>余数符号<strong>与除数相同</strong>；除数为 0 得 #DIV/0!</td></tr>
+<tr><td>INT</td><td><code>INT(number)</code></td><td>向下取整；<code>INT(3.6)=3</code>；<code>INT(-3.2)=-4</code></td><td>不是四舍五入；负数向下更小</td></tr>
+<tr><td>ROUND</td><td><code>ROUND(number,num_digits)</code></td><td>四舍五入；<code>ROUND(3.14159,3)=3.142</code>；<code>ROUND(3.14159,0)=3</code></td><td>第二参数为负时对整数部分舍入</td></tr>
+<tr><td>ABS</td><td><code>ABS(number)</code></td><td>绝对值；<code>ABS(-5)=5</code></td><td>—</td></tr>
+<tr><td>SQRT</td><td><code>SQRT(number)</code></td><td>算术平方根；<code>SQRT(9)=3</code></td><td>负数得 #NUM!</td></tr>
+<tr><td>RAND</td><td><code>RAND()</code></td><td>返回 <strong>[0,1)</strong> 的随机小数，无参数</td><td>每次重算会变</td></tr>
+<tr><td>RANDBETWEEN</td><td><code>RANDBETWEEN(bottom,top)</code></td><td>返回 [bottom,top] 的随机整数；<code>RANDBETWEEN(1,100)</code></td><td>两端都包含</td></tr>
+</tbody></table>
+<ul><li>生成 <strong>[A,B) 的随机小数</strong>：<code>=RAND()*(B-A)+A</code>。</li><li>生成 <strong>[A,B) 的随机整数</strong>：<code>=INT(RAND()*(B-A))+A</code>。例：<code>=INT(RAND()*40+60)</code> → [60,100) 的整数。</li><li>生成 <strong>[A,B] 的随机整数</strong>：<code>=RANDBETWEEN(A,B)</code>。</li></ul>
+<h4 id="sec-18">3.3.2 统计函数</h4>
+<p><strong>1. 基础统计</strong></p>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能</th><th>关键点</th></tr></thead><tbody>
+<tr><td>SUM</td><td><code>SUM(n1,[n2],…)</code></td><td>求和</td><td>单元格引用中的文本/逻辑值被忽略；直接参数中的 TRUE/FALSE、数字文本会被计算</td></tr>
+<tr><td>AVERAGE</td><td><code>AVERAGE(n1,[n2],…)</code></td><td>算术平均值</td><td>忽略引用中的文本、逻辑值、空单元格；分母只算数值个数</td></tr>
+<tr><td>COUNT</td><td><code>COUNT(v1,[v2],…)</code></td><td>统计<strong>数值</strong>个数</td><td>不统计文本、逻辑值、空；直接参数中的数字文本和逻辑值例外</td></tr>
+<tr><td>COUNTA</td><td><code>COUNTA(v1,[v2],…)</code></td><td>统计<strong>非空</strong>单元格个数</td><td>包括文本、逻辑值、错误值、空文本 <code>""</code></td></tr>
+<tr><td>MAX</td><td><code>MAX(n1,[n2],…)</code></td><td>最大值</td><td>忽略文本/逻辑值（引用中）</td></tr>
+<tr><td>MIN</td><td><code>MIN(n1,[n2],…)</code></td><td>最小值</td><td>同上</td></tr>
+<tr><td>RANK</td><td><code>RANK(number,ref,[order])</code></td><td>排名</td><td>order=0/省略：降序（最大值第 1）；order=1：升序（最小值第 1）</td></tr>
+</tbody></table>
+<ul><li>例：<code>=SUM(A2:F2)</code>；<code>=AVERAGE(B2:B7)</code>；<code>=MAX(B2:B7)</code>；<code>=MIN(B2:B7)</code>。</li><li><code>=COUNT(1,2,3,"苹果")</code> = <strong>3</strong>；<code>=COUNTA(1,2,3,"苹果")</code> = <strong>4</strong>。</li><li>若 A1=12、A2="2"、A3=TRUE：<code>=AVERAGE(A1,A2,A3)</code> = <strong>12</strong>（引用中的文本和逻辑值不计）；若 A2=0、A3=TRUE，则 <code>=(12+0)/2=6</code>。</li><li><code>=AVERAGE(12,"2",TRUE)</code> = <code>(12+2+1)/3=5</code>（直接参数例外）。</li><li><strong>RANK</strong>：<code>=RANK(G2,$G$2:$G$7)</code>；<code>ref</code> 必须是<strong>绝对引用</strong>，否则复制会错位。重复值同排名，后续名次跳号（如 1、2、2、4）。</li><li>例：统计学生总人数 <code>=COUNT(B2:B7)</code>；总成绩≥500 的人数 <code>=COUNTIF(G2:G7,"&gt;=500")</code>。</li></ul>
+<p><strong>2. 条件统计（单条件）</strong></p>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能</th></tr></thead><tbody>
+<tr><td>COUNTIF</td><td><code>COUNTIF(range,criteria)</code></td><td>统计满足条件的单元格个数</td></tr>
+<tr><td>SUMIF</td><td><code>SUMIF(range,criteria,[sum_range])</code></td><td>对满足条件的行求和；省略 sum_range 时对 range 本身求和</td></tr>
+<tr><td>AVERAGEIF</td><td><code>AVERAGEIF(range,criteria,[average_range])</code></td><td>对满足条件的行求平均；省略 average_range 时对 range 本身求平均</td></tr>
+</tbody></table>
+<ul><li><code>=COUNTIF(G2:G7,70)</code> 统计等于 70 的个数。</li><li><code>=SUMIF(B2:B7,"&gt;=100")</code> 对 ≥100 的求和。</li><li><code>=AVERAGEIF(D2:D7,"&lt;100")</code> 对 &lt;100 的求平均。</li><li>条件写法：<ul><li>数值比较必须加引号：<code>"&gt;=100"</code>、<code>"&lt;100"</code>、<code>"&lt;&gt;0"</code>；</li><li>等于某文本：<code>"教师"</code>、<code>"广告部"</code>；</li><li>条件为数字可直接写 <code>70</code>（不加引号）；</li><li>条件拼接单元格：<code>"&gt;"&amp;A1</code>、<code>"*"&amp;A1&amp;"*"</code>；</li><li>通配符：<code>?</code> 一个字符，<code>*</code> 任意多个字符；如 <code>"张*"</code> 表示姓张。</li></ul></li><li>例：统计计算机成绩 ≥100 的计算机成绩之和 <code>=SUMIF(B2:B7,"&gt;=100")</code>；统计广告部工资总和 <code>=SUMIF(B3:B46,"广告部",E3:E46)</code>。</li></ul>
+<p><strong>3. 多条件统计</strong></p>
+<table><thead><tr><th>函数</th><th>语法（注意参数顺序）</th></tr></thead><tbody>
+<tr><td>COUNTIFS</td><td><code>COUNTIFS(criteria_range1,criteria1,[criteria_range2,criteria2],…)</code></td></tr>
+<tr><td>SUMIFS</td><td><code>SUMIFS(sum_range,criteria_range1,criteria1,[criteria_range2,criteria2],…)</code></td></tr>
+<tr><td>AVERAGEIFS</td><td><code>AVERAGEIFS(average_range,criteria_range1,criteria1,[criteria_range2,criteria2],…)</code></td></tr>
+</tbody></table>
+<ul><li><strong>SUMIFS/AVERAGEIFS 的第一个参数是求和/求平均区域</strong>，后面才是条件区域和条件；COUNTIFS 没有求和区域，直接条件成对出现。</li><li>所有条件区域必须<strong>大小相同、形状一致</strong>。</li><li>例：<code>=COUNTIFS(B$2:B$31,"&gt;=70",B$2:B$31,"&lt;80")</code>。</li><li>例：统计 A2 销售人员销售 U 盘金额：<code>=SUMIFS(C2:C13,A2:A13,"A2",B2:B13,"U盘")</code>。</li><li>例：统计 A3 销售人员销售摄像头的平均金额：<code>=AVERAGEIFS(C2:C13,A2:A13,"A3",B2:B13,"摄像头")</code>。</li><li>例：企划部姓张员工的绩效工资总和：<code>=SUMIFS(G:G,B:B,"企划部",A:A,"张*")</code>。</li><li>例：岗位津贴 &gt;1000 且工龄 &gt;10 的员工平均总收入：<code>=AVERAGEIFS(H:H,F:F,"&gt;1000",D:D,"&gt;10")</code>。</li><li>例：总收入 &gt;4000 的员工平均岗位津贴：<code>=AVERAGEIF(H:H,"&gt;4000",F:F)</code> 或 <code>=AVERAGEIFS(F:F,H:H,"&gt;4000")</code>。</li></ul>
+<p><strong>4. 其他统计</strong></p>
+<ul><li><code>FREQUENCY(data_array,bins_array)</code>：按分段点统计频数，返回数组，需按 <code>Ctrl+Shift+Enter</code>；如 <code>{=FREQUENCY(H:H,K20:K21)}</code>。</li><li><code>COUNTBLANK(range)</code>：统计空单元格；<code>COUNTIF(range,"")</code> 也可。</li><li>条件统计的数组写法（旧版）：<code>{=SUM((A2:A10&lt;5)*1)}</code>；多条件 <code>{=SUM((条件1)*(条件2)*1)}</code>；条件求和 <code>{=SUM((条件1)*汇总区域)}</code>。</li></ul>
+<h4 id="sec-19">3.3.3 文本函数</h4>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能/例</th></tr></thead><tbody>
+<tr><td>LEN</td><td><code>LEN(text)</code></td><td>字符数（含空格、标点；一个汉字算 1 个字符）；<code>LEN("WPS")=3</code></td></tr>
+<tr><td>LEFT</td><td><code>LEFT(text,[num_chars])</code></td><td>从左边取；省略第二参数默认 1；<code>LEFT("SWUFE",2)="SW"</code></td></tr>
+<tr><td>RIGHT</td><td><code>RIGHT(text,[num_chars])</code></td><td>从右边取；<code>RIGHT("WPS",2)="PS"</code></td></tr>
+<tr><td>MID</td><td><code>MID(text,start_num,num_chars)</code></td><td>从第 start_num 位起取 num_chars 个；<code>MID("WPS",2,1)="P"</code></td></tr>
+<tr><td>FIND</td><td><code>FIND(find_text,within_text,[start_num])</code></td><td>查找子串第一次出现的位置（1 开始）；找不到返回 #VALUE!；<strong>区分大小写</strong>；<code>FIND("s","wps")=3</code></td></tr>
+<tr><td>REPLACE</td><td><code>REPLACE(old_text,start_num,num_chars,new_text)</code></td><td>从 start_num 起替换 num_chars 个字符；<code>REPLACE("wps",2,2,"ord")="word"</code></td></tr>
+<tr><td>TEXT</td><td><code>TEXT(value,format_text)</code></td><td>将数值/日期转为指定格式文本；<code>TEXT(123,"0000")="0123"</code></td></tr>
+</tbody></table>
+<ul><li><strong>位置起点是 1</strong>，不是 0；MID 的第二参数是起始位置，第三参数是<strong>长度</strong>。</li><li>FIND 找不到返回 <code>#VALUE!</code>；可用 <code>ISNUMBER(FIND(...))</code> 判断是否包含。</li><li>例：身份证提取生日：<code>=MID(C2,7,4)&amp;"年"&amp;MID(C2,11,2)&amp;"月"&amp;MID(C2,13,2)&amp;"日"</code>；或 <code>=TEXT(MID(C2,7,8),"0000年00月00日")</code>。</li><li>例：身份证最后 4 位替换为 <code>****</code>：<code>=REPLACE(C2,15,4,"****")</code>。</li><li>例：取电话号码“-”右侧号码：<code>=RIGHT(D2,LEN(D2)-FIND("-",D2))</code>；固定 8 位可 <code>=RIGHT(D2,8)</code>。</li><li>例：身份证第 17 位判断性别：<code>=IF(MOD(MID(C2,17,1),2)=1,"男","女")</code>。</li><li>例：查找同一个字母第二次出现位置：<code>=FIND("A",A1,FIND("A",A1)+1)</code>。</li><li>例：日期格式化 <code>=TEXT("2025/9/1","yyyy年mm月dd日")</code>。</li><li>补充：<code>TRIM</code> 去首尾空格、<code>UPPER/LOWER</code> 大小写、<code>SEARCH</code> 不区分大小写（了解）。</li></ul>
+<h4 id="sec-20">3.3.4 逻辑函数</h4>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能</th></tr></thead><tbody>
+<tr><td>AND</td><td><code>AND(logical1,[logical2],…)</code></td><td>全部为 TRUE 才返回 TRUE</td></tr>
+<tr><td>OR</td><td><code>OR(logical1,[logical2],…)</code></td><td>任一为 TRUE 返回 TRUE</td></tr>
+<tr><td>NOT</td><td><code>NOT(logical)</code></td><td>取反</td></tr>
+<tr><td>IF</td><td><code>IF(logical_test,value_if_true,[value_if_false])</code></td><td>条件真返回第二参数，假返回第三参数；省略第三参数时返回 FALSE</td></tr>
+</tbody></table>
+<ul><li>例：<code>=IF(1=2,"是","否")</code> → 否；<code>=AND(1=2,2&gt;0,3=3)</code> → FALSE；<code>=OR(1=2,2&gt;0,3=3)</code> → TRUE。</li><li>嵌套 IF：<code>=IF(J2&gt;=280,"优秀",IF(J2&gt;=260,"良好","一般"))</code>（从高分到低分判断，顺序不能乱）。</li><li>三门都 ≥90：<code>=IF(AND(G2&gt;=90,H2&gt;=90,I2&gt;=90),"是","否")</code>。</li><li>至少一门 ≥90：<code>=IF(OR(G2&gt;=90,H2&gt;=90,I2&gt;=90),"是","否")</code>。</li><li>至少两门 ≥90：<code>=IF((A1&gt;=90)+(B1&gt;=90)+(C1&gt;=90)&gt;=2,"是","否")</code>（TRUE 当 1，FALSE 当 0；也可用 SUM 数组）。</li><li>判断奇偶：<code>=IF(MOD(A2,2)=1,"奇数","偶数")</code>。</li><li><code>IFERROR(原公式,出错返回值)</code> 可处理 #N/A、#VALUE! 等（补充）。</li></ul>
+<h4 id="sec-21">3.3.5 日期时间函数</h4>
+<table><thead><tr><th>函数</th><th>语法</th><th>功能/例</th></tr></thead><tbody>
+<tr><td>TODAY</td><td><code>TODAY()</code></td><td>当前系统日期，无参数</td></tr>
+<tr><td>NOW</td><td><code>NOW()</code></td><td>当前系统日期和时间，无参数</td></tr>
+<tr><td>YEAR</td><td><code>YEAR(date)</code></td><td>取年份；<code>YEAR(TODAY())</code></td></tr>
+<tr><td>MONTH</td><td><code>MONTH(date)</code></td><td>取月份（1~12）</td></tr>
+<tr><td>DAY</td><td><code>DAY(date)</code></td><td>取日（1~31）</td></tr>
+<tr><td>DATE</td><td><code>DATE(year,month,day)</code></td><td>组合成日期；<code>DATE(2025,3,1)</code> → 2025/3/1</td></tr>
+<tr><td>WEEKDAY</td><td><code>WEEKDAY(serial_number,[return_type])</code></td><td>返回星期；缺省/1：周日=1…周六=7；2：周一=1…周日=7</td></tr>
+<tr><td>DATEDIF</td><td><code>DATEDIF(start_date,end_date,type)</code></td><td>计算两个日期差；type："Y" 年数、"M" 月数、"D" 天数；隐藏函数，需手动输入</td></tr>
+<tr><td>NETWORKDAYS</td><td><code>NETWORKDAYS(start_date,end_date,[holidays])</code></td><td>返回两个日期之间的工作日天数（排除周六、周日和指定假日）</td></tr>
+</tbody></table>
+<ul><li>日期本质是数值，可直接加减；<code>=TODAY()+7</code> 为 7 天后。</li><li>DATEDIF 要求 start_date ≤ end_date，否则 #NUM!；第三参数必须加双引号；大小写不敏感。</li><li><code>=DATEDIF(A9,TODAY(),"Y")</code> 计算年龄；<code>=DATEDIF("2000-01-01",TODAY(),"d")</code> 计算天数。</li><li><code>=WEEKDAY("2025-09-01",2)</code>：若该日为周一则返回 1。</li><li><code>=NETWORKDAYS("2025-09-01","2025-09-30")</code> 计算 9 月工作日；第三参数可指定节假日区域。</li><li>日期格式：<code>yyyy-mm-dd</code>、<code>yyyy/mm/dd</code>；时间 <code>hh:mm:ss</code>；星期函数返回值不要与“星期几文字”混淆。</li></ul>
+<h4 id="sec-22">3.3.6 查找与引用函数（重点）</h4>
+<p><strong>1. 基本术语</strong></p>
+<ul><li>查找值：要查找的值；查找范围：包含查找值和返回值的数据区域；返回值：找到后返回的结果；匹配类型：精确/近似。</li><li><strong>精确匹配</strong>：找不到返回 #N/A；<strong>近似匹配</strong>：要求查找区域按升序排列，返回“小于等于查找值的最大值”对应的结果；若查找值小于最小值，返回 #N/A。</li></ul>
+<p><strong>2. LOOKUP</strong></p>
+<ul><li>向量形式：<code>LOOKUP(lookup_value,lookup_vector,[result_vector])</code>；lookup_vector 必须按<strong>升序</strong>排序；result_vector 大小与查找区域一致。</li><li>数组形式：<code>LOOKUP(lookup_value,array)</code>；在数组的第一行/第一列查找，返回最后一行/最后一列对应位置的值。</li><li>例：<code>=LOOKUP(A2,销售总金额!$A$2:$A$24,销售总金额!$B$2:$B$24)</code>。</li><li>常考：LOOKUP 要求查找区升序；否则结果可能错误。</li></ul>
+<p><strong>3. VLOOKUP（垂直查找）</strong></p>
+<ul><li>语法：<code>VLOOKUP(lookup_value,table_array,col_index_num,[range_lookup])</code>。</li><li>查找值必须位于 table_array 的<strong>第一列</strong>；<code>col_index_num</code> 是返回值在 table_array 中的<strong>相对列号</strong>（从 1 开始）。</li><li>第四参数：<code>TRUE</code> 或省略 = <strong>近似匹配</strong>（第一列必须升序）；<code>FALSE</code>/<code>0</code> = <strong>精确匹配</strong>（不需排序）。</li><li>例：<code>=VLOOKUP(C2,年终奖金!$A$2:$B$11,2,FALSE)</code>。</li><li>限制：不能向左查找；列号超出范围返回 #REF!；找不到 #N/A；查找文本注意空格、全半角。</li><li>跨表引用要加工作表名和 <code>!</code>；查找区域通常加 <code>$</code> 绝对引用。</li></ul>
+<p><strong>4. HLOOKUP（水平查找）</strong></p>
+<ul><li>语法：<code>HLOOKUP(lookup_value,table_array,row_index_num,[range_lookup])</code>。</li><li>查找值必须在 table_array 的<strong>第一行</strong>；<code>row_index_num</code> 是返回值在查找区域中的相对行号。</li><li>第四参数：TRUE/省略 = 近似（第一行必须升序）；FALSE/0 = 精确。</li><li>例：<code>=HLOOKUP(D2,提成比率!$B$3:$F$4,2)</code>（省略第四参数，近似；首行必须升序）。</li><li><strong>模拟题</strong>：HLOOKUP 第四参数为 TRUE 时，第二参数区域的首行必须<strong>升序</strong>（答案 B）。</li></ul>
+<p><strong>5. XLOOKUP（新版 WPS）</strong></p>
+<ul><li>语法：<code>XLOOKUP(lookup_value,lookup_array,return_array,[if_not_found],[match_mode],[search_mode])</code>。</li><li>默认<strong>精确匹配</strong>；不要求返回值在查找列右侧；可指定找不到时的返回值。</li><li><strong>match_mode</strong>：0/省略=精确；-1=近似，找小于等于查找值的最大值；1=近似，找大于等于查找值的最小值；2=支持通配符。</li><li><strong>search_mode</strong>：1/省略=从第一项向下/向后找；-1=从最后一项向上/向前找；2=按升序二分查找；-2=按降序二分查找。</li><li>例：<code>=XLOOKUP(A2,销售总金额!A2:A24,销售总金额!B2:B24,"未找到",0)</code>。</li><li>例：<code>=XLOOKUP(C2,年终奖金!$A$2:$A$11,年终奖金!$B$2:$B$11,,0)</code>。</li><li>与 VLOOKUP 的区别：XLOOKUP 可双向查找、默认精确、无需列号、可内置错误处理；VLOOKUP 只能从左向右、默认近似、需列号。</li></ul>
+<p><strong>6. MATCH</strong></p>
+<ul><li>语法：<code>MATCH(lookup_value,lookup_array,[match_type])</code>；lookup_array 必须是<strong>一行或一列</strong>。</li><li>match_type：1/省略 = 升序近似，找 ≤ 查找值的最大值的位置；0 = 精确匹配，不需排序；-1 = 降序近似，找 ≥ 查找值的最小值的位置。</li><li>返回的是<strong>位置（第几个）</strong>，不是值本身；常与 INDEX 配合。</li><li>例：<code>=MATCH(F2,B2:H2)</code>（默认 1，近似，注意区域需升序）；<code>=MATCH("苹果",B1:E1,0)</code>。</li><li>例：<code>=MATCH(H13,A3:A11,0)</code> 找行号；<code>=MATCH(H14,B2:H2,0)</code> 找列号。</li></ul>
+<p><strong>7. INDEX</strong></p>
+<ul><li>语法：<code>INDEX(array,row_num,[column_num])</code>。</li><li>返回区域中指定行、列交叉处的值/引用；行、列号是<strong>相对区域</strong>的编号。</li><li><code>row_num=0</code> 或 <code>column_num=0</code>：返回整列/整行；单行/单列区域可省略相应参数。</li><li>例：<code>=INDEX(A2:F8,2,2)</code> → 浦发银行；<code>=INDEX(B2:B8,MATCH(MAX(E2:E8),E2:E8,0))</code> → 现价最高的股票名称。</li><li>例：<code>=INDEX(B3:H11,MATCH(H13,A3:A11,0),MATCH(H14,B2:H2,0))</code> → 指定行、列交叉值。</li><li><strong>工资表整行求和</strong>：<code>=SUM(INDEX(B2:E12,MATCH(H1,A2:A12,0),0))</code> 或 <code>=SUM(INDEX(B2:E12,MATCH(H1,A2:A12,0),))</code>（WPS 中第三参数写 0，或留空但保留占位逗号时返回整行，再 SUM；只省略第三参数不写逗号会报错）；模拟题答案 A 即此写法。</li><li>与 MATCH 组合是“行列号不确定”的标准方案：MATCH 找位置，INDEX 取值。</li></ul>
+<p><strong>8. ROW / COLUMN / OFFSET / LARGE / SMALL</strong></p>
+<ul><li><code>ROW([reference])</code>：返回引用行号；省略返回当前单元格行号；<code>ROW(A3)=3</code>。</li><li><code>COLUMN([reference])</code>：返回引用列号；省略返回当前单元格列号；<code>COLUMN(D3)=4</code>。</li><li><code>OFFSET(reference,rows,cols,[height],[width])</code>：以 reference 为基准，向下/右偏移 rows/cols，返回 height×width 的区域引用；正数向下/右，负数向上/左；height、width 必须为正；<code>OFFSET(A1,1,1)</code>=B2；<code>SUM(OFFSET(A1,1,1,2,2))</code> 对 B2:C3 求和。</li><li><code>LARGE(array,k)</code>：第 k 大；<code>SMALL(array,k)</code>：第 k 小；<code>LARGE(A2:B6,3)</code> 第三大。</li><li>补充：<code>ROW()</code>/<code>COLUMN()</code> 返回的是绝对行号/列号，不是区域内的相对位置。</li></ul>
+<p><strong>9. IS 类与财务（低频）</strong></p>
+<ul><li><code>ISERROR(value)</code>：值为任一错误值返回 TRUE；<code>ISNUMBER(value)</code>：数值返回 TRUE；<code>ISNUMBER(3)=TRUE</code>，<code>ISNUMBER("3")=FALSE</code>。</li><li><code>FV(rate,nper,pmt,[pv],[type])</code>：未来值；<code>PMT(rate,nper,pv,[fv],[type])</code>：每期付款额；<code>RATE(nper,pmt,pv,[fv],[type],[guess])</code>：每期利率；现金流入为正、流出为负；type 0=期末、1=期初。低频，优先掌握前面的必考函数。</li></ul>
+<p><strong>10. 查找函数速查表</strong></p>
+<table><thead><tr><th>要查什么</th><th>首选</th></tr></thead><tbody>
+<tr><td>按首列精确查右侧值</td><td><code>VLOOKUP(值,表,列号,FALSE)</code></td></tr>
+<tr><td>按首行精确查下方值</td><td><code>HLOOKUP(值,表,行号,FALSE)</code></td></tr>
+<tr><td>近似分段（税率/等级）</td><td><code>VLOOKUP/Lookup/HLOOKUP(...,TRUE)</code>，区域升序</td></tr>
+<tr><td>可向左查、带找不到提示</td><td><code>XLOOKUP(值,查找区,返回区,"未找到",0)</code></td></tr>
+<tr><td>已知行列号取值</td><td><code>INDEX(区域,行号,列号)</code></td></tr>
+<tr><td>找位置再取值</td><td><code>INDEX(区域,MATCH(...),MATCH(...))</code></td></tr>
+<tr><td>找最大值对应的名称</td><td><code>INDEX(名称列,MATCH(MAX(数值列),数值列,0))</code></td></tr>
+<tr><td>最大/最小/第 k 大</td><td><code>MAX/MIN/LARGE/SMALL</code></td></tr>
+</tbody></table>
+<h3 id="sec-23">3.4 数据分析</h3>
+<p><strong>1. 排序</strong></p>
+<ul><li>位置：数据 → 排序。</li><li>单条件：选中数据区任一单元格，直接升序/降序；整个数据列表参与排序。</li><li>多条件：数据 → 排序 → 排序对话框，设置“主要关键字”“次要关键字”，分别选择升序/降序；支持按数值、单元格颜色、字体颜色、条件格式排序。</li><li><strong>必须勾选“数据包含标题”</strong>（若第一行是标题），否则标题会参与排序。</li><li>排序前不要选中整列（避免只排一列导致行错位）；通常选中整个数据区或区域中一个单元格。</li><li>例：先按“销售地区”升序，再按“总金额”降序：主要关键字=销售地区（升序），次要关键字=总金额（降序）。</li></ul>
+<p><strong>2. 筛选</strong></p>
+<ul><li><strong>自动筛选</strong>：数据 → 筛选；每列出现下拉按钮；可按文本/数字/颜色/日期筛选；文本筛选含“包含、开头是、结尾是”等模糊条件；数字筛选含大于、小于、介于、前 10 项、平均值等。</li><li><strong>高级筛选</strong>：数据 → 筛选 → 高级；需先准备<strong>条件区域</strong>（通常在数据列表之外）。<ul><li>条件区域第一行是列标题（必须与数据表标题完全一致，最好复制）；</li><li><strong>同一行内的条件用“与”（AND）</strong>；<strong>不同行的条件用“或”（OR）</strong>；</li><li>条件区域中某列为空，表示该列不限制；</li><li>文本匹配：可直接写 <code>北京</code>；以 <code>=</code> 开头可写公式，如 <code>=10</code>；文本条件省略 <code>=</code> 时可能按近似匹配（课程强调最好写清楚）；</li><li>选择“在原有区域显示筛选结果”或“将筛选结果复制到其他位置”（需指定复制到）；</li><li>勾选“不重复的记录”可去重。</li></ul></li><li>例：条件区域：<pre><code>地区    现价
+北京    &gt;10
+        &lt;=5</code></pre><br>含义：<code>(地区=北京 且 现价&gt;10) 或 (任意地区 且 现价&lt;=5)</code> → 模拟题答案 B。</li><li>取消筛选：数据 → 筛选（再次点击）或“清除”。</li></ul>
+<p><strong>3. 删除重复项</strong></p>
+<ul><li>数据 → 删除重复项；选择按哪些列判断重复；可保留第一次出现的行。</li><li>与“筛选不重复记录”区别：删除重复项会真正删除数据行；筛选只隐藏/复制结果。</li></ul>
+<p><strong>4. 分类汇总</strong></p>
+<ul><li><strong>前提：必须先对分类字段排序</strong>（升序/降序均可），否则汇总结果会分散。</li><li>位置：数据 → 分类汇总（分级显示）。</li><li>设置：分类字段、汇总方式（求和、平均值、计数、最大值、最小值、乘积等）、选定汇总项；可勾选“替换当前分类汇总”“每组数据分页”“汇总结果显示在数据下方”。</li><li>生成后左侧出现分级显示按钮（1、2、3 级），可折叠/展开；汇总行默认灰底。</li><li>取消：再次打开分类汇总 → 选择“全部删除”。</li><li>例：按“学院”分类，统计“人数”：先按学院排序，再分类汇总，分类字段=学院，汇总方式=计数，汇总项=某个非空列（如姓名）。</li><li>例：按“地区”分类求“销售额”总和：先按地区排序，分类字段=地区，汇总方式=求和，汇总项=销售额。</li></ul>
+<p><strong>5. 数据透视表</strong></p>
+<ul><li>位置：插入 → 数据透视表；选择数据源和放置位置。</li><li>字段区域：<ul><li><strong>行</strong>：行标签（如学院、专业）；</li><li><strong>列</strong>：列标签（如年份、性别）；</li><li><strong>值</strong>：汇总项（求和、计数、平均、最大、最小），数值字段默认求和，文本默认计数；</li><li><strong>筛选</strong>：用于整体筛选。</li></ul></li><li>可拖动字段调整；值字段设置可改汇总方式和计算类型；可创建组（数值分组、日期按年/季度/月分组）；源数据变化后需<strong>刷新</strong>。</li><li>数据透视表不能直接修改汇总值；需要修改源数据或值字段设置。</li><li>分类汇总 vs 数据透视表：分类汇总要求先排序、适合单层/多层简单汇总；数据透视表不需排序、可多维度交叉汇总、灵活。</li></ul>
+<h3 id="sec-24">3.5 图表</h3>
+<p><strong>1. 图表类型与选择</strong></p>
+<table><thead><tr><th>图表</th><th>用途</th></tr></thead><tbody>
+<tr><td>柱形图/条形图</td><td>比较不同类别的大小；条形图横向，适合类别名较长</td></tr>
+<tr><td>折线图</td><td>显示随时间/顺序的变化趋势</td></tr>
+<tr><td>饼图</td><td>显示各部分占整体的比例；只能有一个数据系列，不适合类别太多</td></tr>
+<tr><td>散点图</td><td>显示两个数值变量之间的关系/相关性；可加趋势线、显示公式和 R²</td></tr>
+<tr><td>面积图</td><td>趋势 + 累积关系（了解）</td></tr>
+<tr><td>雷达图</td><td>多指标综合评价（了解）</td></tr>
+</tbody></table>
+<ul><li>题目问“验证变量间关系/相关程度” → <strong>散点图</strong>；问“变化趋势” → <strong>折线图</strong>；问“构成比例” → <strong>饼图</strong>；问“比较” → <strong>柱形图</strong>。</li></ul>
+<p><strong>2. 创建与编辑</strong></p>
+<ul><li>选择数据区（含标题）→ 插入 → 选择图表类型；不连续区域按住 Ctrl。</li><li>图表元素：图表区、绘图区、标题、图例、坐标轴、数据标签、网格线、趋势线。</li><li>切换行/列：图表工具 → 设计 → 切换行/列。</li><li>添加标题、坐标轴标题、数据标签、图例位置、坐标轴刻度。</li><li>柱形图加趋势线：选中数据系列 → 右键 → 添加趋势线（线性）；可勾选“显示公式”“显示 R 平方值”。</li><li>修改数据源：右键图表 → 选择数据；源数据变化图表自动更新。</li><li>图表位置：嵌入当前工作表，或新工作表（图表工作表）。</li><li>图表类型切换：右键 → 更改图表类型。</li></ul>
+<h3 id="sec-25">3.6 WPS 必杀陷阱（考前逐条看）</h3>
+<ol><li><strong>默认扩展名 .et</strong>；不是 .xlsx（WPS 可兼容 .xlsx，但“WPS 表格创建的文件”按老师说法为 .et）。</li><li><strong>最大行列 1048576×16384</strong>；最后一列的列标是 XFD（列字母 XFD）。</li><li><strong>Alt+Enter 换行</strong>；Enter 是确认并移动到下一单元格；Ctrl+Enter 是填充到选中区域（了解）。</li><li><strong>F4 切换引用格式</strong>；<code>$A$1</code> 全绝对、<code>$A1</code> 锁列不锁行、<code>A$1</code> 锁行不锁列。别记反。</li><li><strong>COUNT 数数字，COUNTA 数非空</strong>；<code>COUNT(1,2,3,"苹果")=3</code>，<code>COUNTA(...)=4</code>。</li><li><strong>COUNTIF/SUMIF 条件加引号</strong>；<code>"&gt;=100"</code>；SUMIFS 求和区域放第一。</li><li><strong>RANK 排名区域绝对引用</strong>；降序 0/省略，升序 1。</li><li><strong>VLOOKUP 第四参数</strong>：TRUE/省略=近似（查找列升序）；FALSE/0=精确。<strong>默认是近似</strong>，考试最爱考。</li><li><strong>HLOOKUP 查首行，VLOOKUP 查首列</strong>；HLOOKUP 第三参数是行号，VLOOKUP 第三参数是列号。</li><li><strong>LOOKUP/MATCH 默认 1（近似）</strong>；MATCH 返回位置，不是值；精确用 0。</li><li><strong>XLOOKUP 默认精确</strong>，可向左查，可设“未找到”；<code>match_mode -1</code> 找小于等于，<code>1</code> 找大于等于。</li><li><strong>INDEX 第三参数为 0 或留空（必须保留逗号）返回整行，第二参数为 0 返回整列</strong>；<code>SUM(INDEX(区域,MATCH(...),0))</code> 是整行求和。</li><li><strong>FIND 区分大小写、找不到 #VALUE!、位置从 1 开始</strong>；LEFT/RIGHT 第二参数省略=1。</li><li><strong>MOD 余数符号跟除数</strong>；INT 向下取整；ROUND 四舍五入。</li><li><strong>RAND 是 [0,1)</strong>；RANDBETWEEN 两端都含；生成 [A,B) 用 RAND 公式时 <code>INT(RAND()*(B-A))+A</code>。</li><li><strong>日期函数</strong>：TODAY 无参数、NOW 含时间；WEEKDAY 默认周日=1；DATEDIF 第三参数加引号；DATEDIF 是隐藏函数。</li><li><strong>IF 嵌套顺序</strong>：从最严格/最高分往低判断；漏写第三参数返回 FALSE。</li><li><strong>AND/OR 返回 TRUE/FALSE</strong>；至少两门 ≥90 可用 <code>(A1&gt;=90)+(B1&gt;=90)+(C1&gt;=90)&gt;=2</code>。</li><li><strong>分类汇总先排序</strong>；高级筛选同行为 AND、异行为 OR；条件区域标题必须一致。</li><li><strong>筛选/分类汇总/排序的数据区尽量避免合并单元格</strong>；否则容易错位。</li><li><strong>选择性粘贴“乘”</strong>用于批量乘 1.1：空单元格输入 1.1→复制→选数据区→选择性粘贴→乘；不要连标题一起乘。</li><li><strong>图表</strong>：散点图看关系、折线图看趋势、饼图看占比、柱形图做比较；饼图只有一个系列。</li><li><strong>公式复制</strong>：相对变、绝对不变、混合看 $ 在哪；跨表引用加 <code>!</code>。</li><li><strong>文本比较</strong>：<code>"ABCD"&gt;"ABC"</code> 为 TRUE（前缀相同，长的大）；<code>FALSE&gt;TRUE</code> 为 FALSE；<code>1&lt;2</code> 为 TRUE；日期文本按字符比较时注意“2020-10-15”&gt;<code>2020-10-1</code>。</li><li><strong>错误值</strong>：#DIV/0! 除零、#VALUE! 类型错、#REF! 引用无效、#NAME? 名称错、#NUM! 数值范围、#N/A 查找不到。</li></ol>
+<hr>
+<h2 id="sec-26">4. 数据库（18 分）</h2>
+<h3 id="sec-27">4.1 数据库系统基本概念</h3>
+<p><strong>1. 数据与信息</strong></p>
+<ul><li><strong>数据（Data）</strong>：描述事物特征的物理符号；包括数据类型、数据取值、数据含义。</li><li><strong>信息</strong>：数据的内涵/意义；数据是信息的表达形式，信息是数据的内涵。</li><li><strong>数据库（DB）</strong>：长期存储在计算机内、有组织、可共享的大量数据的集合。</li><li><strong>DBMS（数据库管理系统）</strong>：对数据库实施统一管理、控制和操作的系统软件；是数据库系统的核心。例：PostgreSQL、MySQL、Oracle、SQL Server、DB2、SQLite、Access；国产：华为 OpenGauss、阿里 PolarDB、腾讯 TDSQL、达梦、OceanBase 等。</li><li><strong>DBA（数据库管理员）</strong>：利用 DBMS 对数据库进行规划设计、管理、监控、维护。</li><li><strong>DBS（数据库系统）</strong>：硬件 + 数据库 + 软件 + 相关人员。</li><li>用户使用方式：DBA 直接使用 DBMS；一般用户通过应用系统 → DBMS → 数据库。</li></ul>
+<p><strong>2. 数据库系统的优点</strong></p>
+<ul><li>数据冗余度低、扩展性好；</li><li>数据共享性好；</li><li>保证数据的安全性和完整性；</li><li>实现数据独立性；</li><li>便于发挥数据价值。</li></ul>
+<p><strong>3. 数据管理技术的发展</strong></p>
+<ul><li>人工管理 → 文件系统 → 数据库系统；数据库技术是数据存储和管理的基础与核心技术。</li><li>数据库系统阶段的特点：数据结构化、共享性高、冗余度低、独立性高、由 DBMS 统一管理与控制。</li></ul>
+<h3 id="sec-28">4.2 数据模型与 E-R 模型</h3>
+<p><strong>1. 数据模型的概念</strong></p>
+<ul><li>数据模型是对现实世界数据特征的抽象，描述数据结构、数据联系及数据操作。</li><li>建立数据模型的过程称为数据建模。</li><li><strong>两个层次</strong>：<ol><li><strong>概念模型</strong>：面向现实世界、与具体 DBMS 无关；常用 <strong>E-R 模型</strong>；</li><li><strong>数据模型</strong>：DBMS 支持并实现，如层次、网状、关系、面向对象模型。</li></ol></li></ul>
+<p><strong>2. 数据模型的三要素</strong></p>
+<ol><li><strong>数据结构</strong>：描述数据的类型、内容、性质以及数据间的联系；如树、有向图、二维表。</li><li><strong>数据操作</strong>：对数据允许执行的操作，主要是<strong>查询</strong>和<strong>更新</strong>（插入、删除、修改）。</li><li><strong>数据的完整性约束</strong>：保证数据正确性、一致性的一组规则。</li></ol>
+<p><strong>3. E-R 模型基本术语</strong></p>
+<ul><li><strong>实体（Entity）</strong>：客观存在并且可以相互区分的事物（一个客户、一件商品、一个订单）。</li><li><strong>属性（Attribute）</strong>：实体的特征（客户 ID、电话、地址）。</li><li><strong>域（Domain）</strong>：属性的取值范围（性别：男/女）。</li><li><strong>实体型</strong>：实体的类型，用实体名及属性名集合表达，如“客户（客户 ID，电话，地址）”。</li><li><strong>实体集</strong>：同类型实体的集合，如“所有客户”。</li><li><strong>联系（Relationship）</strong>：实体型之间的数量对应关系；联系也可以有属性（如“选修”联系有成绩、学期）。</li><li><strong>候选码</strong>：能唯一标识一个实体的最小属性集合；一个实体可有多个候选码。</li><li><strong>主码</strong>：从候选码中选定的一个；一个实体型只能有一个主码（但可有多个候选码）。</li></ul>
+<p><strong>4. E-R 图表示</strong></p>
+<ul><li><strong>实体型</strong>：矩形；<strong>属性</strong>：椭圆形；<strong>联系</strong>：菱形；无向边连接。</li><li>候选码属性下加下划线；联系类型标在边上：<strong>1:1、1:n、m:n</strong>。</li><li>例：学校—校长 1:1；商品大类—商品 1:n；学生—课程 m:n。</li><li>两个实体型、多个实体型、同一实体型内部都可建立联系；同一对实体型可有多种联系（浏览、收藏、购买）。</li></ul>
+<p><strong>5. DBMS 支持的数据模型</strong></p>
+<table><thead><tr><th>数据模型</th><th>数据结构</th></tr></thead><tbody>
+<tr><td>层次模型</td><td>树</td></tr>
+<tr><td>网状模型</td><td>有向图</td></tr>
+<tr><td>关系模型</td><td>二维表</td></tr>
+<tr><td>面向对象/对象关系模型</td><td>对象、类等</td></tr>
+</tbody></table>
+<ul><li><strong>E-R 模型是概念模型，不是 DBMS 支持的数据模型</strong>（模拟题答案：E-R 模型）。</li></ul>
+<p><strong>6. E-R 模型转换为关系模型</strong></p>
+<ul><li>一个<strong>实体型</strong>转换为一个关系（二维表），实体属性为列，实体码为主码。</li><li><strong>1:n 联系</strong>：与“多”方实体型合并，在多方表中加入一方的主码和联系属性；<strong>1:1</strong> 可视为 1:n 的特例，并入任一方均可或单独建表。</li><li><strong>m:n 联系</strong>：转换为一个独立的关系，包含相关实体型的主码和联系本身的属性，两个主码共同组成主码（或候选码）。</li><li>例：<ul><li>商品大类 <code>pcate(cid, cname)</code></li><li>商品 <code>product(pid, cid, bid, pname, price, qty)</code>，<code>cid</code> 为外码</li><li>商品统计 <code>pstat(odate, pid, bfreq, damt, dnum, dqty)</code>，<code>(odate, pid)</code> 为主码</li><li>购买订单 <code>orders(订单编号, 日期时间, 商品ID, 客户ID, 购买数量, 购买金额)</code></li></ul></li></ul>
+<h3 id="sec-29">4.3 关系模型与关系运算</h3>
+<p><strong>1. 关系模型的三要素</strong></p>
+<ul><li><strong>数据结构</strong>：关系（二维表）。</li><li><strong>数据操作</strong>：查询、更新。</li><li><strong>完整性约束</strong>：实体完整性、参照完整性、用户自定义完整性。</li></ul>
+<p><strong>2. 关系模型的基本术语</strong></p>
+<ul><li><strong>关系</strong>：二维表；<strong>元组</strong>：行（记录）；<strong>属性</strong>：列（字段）；<strong>分量</strong>：行中某一列的值。</li><li><strong>域</strong>：属性的取值范围；<strong>关系模式</strong>：关系名（属性名集合），如 <code>product(pid, pname, price, qty)</code>。</li><li><strong>度</strong>：关系的属性个数（列数）；<strong>基数</strong>：元组个数（行数）。</li><li>关系中任意两行不能完全相同；属性名不能重复；属性具有原子性（不可再分）；行列次序无关。</li><li><strong>候选码</strong>：能唯一标识元组的属性集；<strong>主码</strong>：选定的候选码；<strong>外码</strong>：本关系中的属性，是另一个关系的主码（或候选码），用于建立两表联系。</li><li><strong>主属性</strong>：包含在任一候选码中的属性；<strong>非主属性</strong>：不在任何候选码中的属性（了解）。</li></ul>
+<p><strong>3. 三类完整性约束</strong></p>
+<table><thead><tr><th>完整性</th><th>规则</th></tr></thead><tbody>
+<tr><td><strong>实体完整性</strong></td><td>主码（候选码）的取值<strong>非空且唯一</strong>；主码不能为 NULL</td></tr>
+<tr><td><strong>参照完整性</strong></td><td>外码的取值要么为 NULL，要么等于被参照关系中某个主码的值</td></tr>
+<tr><td><strong>用户自定义完整性</strong></td><td>由用户根据语义设定：NOT NULL、UNIQUE、CHECK（条件）、DEFAULT 等</td></tr>
+</tbody></table>
+<ul><li><strong>关键区分</strong>：任意属性“不能为空”是<strong>用户自定义完整性</strong>；只有<strong>主码</strong>非空且唯一才是实体完整性。模拟题错误选项 C 即把“某个属性不能取空值”说成实体完整性。</li><li>外码可以为空（表示尚未关联）；但若外码是主码的一部分，则受实体完整性约束不能为空。</li><li>被参照的主码必须先存在；删除/更新被参照行时受外码约束（了解级联）。</li></ul>
+<p><strong>4. 关系运算</strong></p>
+<ul><li>关系操作的对象和结果都是<strong>关系（二维表）</strong>，是集合操作。</li><li><strong>选择（σ）</strong>：从关系中选出满足条件的<strong>行</strong>；<strong>横向</strong>操作。</li><li><strong>投影（π）</strong>：从关系中选出若干<strong>列</strong>；<strong>纵向</strong>操作；关系代数投影会去掉重复行（SQL 查询不自动去重，需 <code>DISTINCT</code>）。</li><li><strong>连接（⋈）</strong>：两个关系按条件在水平方向拼接；<strong>等值连接</strong>、<strong>自然连接</strong>、<strong>外连接</strong>。</li><li>其他：并、交、差、笛卡尔积。</li><li>查询时“先选择、再投影”可减少数据量（课程强调的操作顺序）。</li><li><strong>等值连接</strong>：连接条件用 <code>=</code>，两边属性来自不同表；结果中可能出现<strong>重复列</strong>。</li><li><strong>自然连接</strong>：在所有同名属性上等值连接；结果中同名属性<strong>只保留一份</strong>（关系模型/PostgreSQL；SQLite 课程 PDF 特别注明未取消字段重复，做题按题目所用数据库判断）。</li><li><strong>内连接</strong>：只保留满足连接条件的行；<strong>外连接</strong>：内连接结果 + 不满足条件但只出现在某一表中的行（左外、右外、全外），缺失侧补 NULL。</li></ul>
+<p><strong>5. 关系运算示例</strong></p>
+<ul><li>查询“男”生信息：选择运算。</li><li>查询学生学号和姓名：投影运算。</li><li>查询“女”生的学号和姓名：先选择，再投影。</li><li>查询某学生选修的课程号和成绩：选择 + 投影（或连接后选择/投影）。</li></ul>
+<h3 id="sec-30">4.4 SQL 语言</h3>
+<p><strong>1. SQL 概述</strong></p>
+<ul><li>SQL（Structured Query Language）是关系数据库的标准语言；1974 年 IBM 提出；SQL 标准有 SQL-86、SQL-89、SQL-92、SQL:1999、SQL:2003 等。</li><li>特点：综合统一（定义、查询、操纵、控制）；高度非过程化；面向集合；同一种语法可交互式/嵌入式使用；语言简洁。</li><li>核心命令动词（教材）：<table><thead><tr><th>功能</th><th>动词</th></tr></thead><tbody><tr><td>数据定义</td><td><strong>CREATE、DROP、ALTER</strong></td></tr><tr><td>数据查询</td><td><strong>SELECT</strong></td></tr><tr><td>数据更新</td><td><strong>INSERT、UPDATE、DELETE</strong></td></tr><tr><td>数据控制</td><td><strong>GRANT、REVOKE</strong></td></tr></tbody></table></li></ul>
+<ul><li>SQL 命令<strong>大小写不敏感</strong>；字符串常量用<strong>英文单引号</strong>（如 <code>'销售部'</code>）；标点用英文半角；语句以 <code>;</code> 结束（交互式单句可省略）。</li><li>注释：<code>-- 单行</code>；<code>/* 多行 */</code>。</li><li>关系数据库产品对标准 SQL 有扩展：如 PostgreSQL 用 <code>CURRENT_DATE</code>、<code>LIMIT</code>、<code>::date</code>、<code>TO_CHAR</code>；Oracle 用 <code>SYSDATE</code>。</li></ul>
+<p><strong>2. 创建表（CREATE TABLE）</strong></p>
+<ul><li>语法：<pre><code class="language-sql">CREATE TABLE 表名 (
+    列名1 数据类型 列级完整性约束,
+    列名2 数据类型 列级完整性约束,
+    …,
+    表级完整性约束
+);</code></pre></li><li>PostgreSQL 常用数据类型：<ul><li>整数：<code>INT/INTEGER</code>、<code>SERIAL</code>（自增）；</li><li>小数：<code>REAL</code>（单精度）、<code>DOUBLE PRECISION</code>（双精度）、<code>NUMERIC(M,N)</code>（定点，M 总位数、N 小数位）；</li><li>字符：<code>CHAR(n)</code> 定长、<code>VARCHAR(n)</code> 变长、<code>TEXT</code> 大量文本；</li><li>布尔：<code>BOOLEAN</code>；</li><li>日期时间：<code>DATE</code>、<code>TIME</code>、<code>TIMESTAMP</code>。</li></ul></li><li>约束：<ul><li>列级：<code>PRIMARY KEY</code>、<code>NOT NULL</code>、<code>UNIQUE</code>、<code>CHECK(条件)</code>、<code>DEFAULT 值</code>；</li><li>表级：多列主码 <code>PRIMARY KEY(列1,列2)</code>、外码 <code>FOREIGN KEY(列) REFERENCES 表(主码)</code>、多列 CHECK；</li><li><strong>外码约束必须放在表级</strong>；列级约束可放到表级，表级约束不能放到列级。</li></ul></li><li>例：<pre><code class="language-sql">CREATE TABLE pcate (
+    cid CHAR(2) PRIMARY KEY,
+    cname VARCHAR(12) NOT NULL UNIQUE
+);
+
+CREATE TABLE product (
+    pid VARCHAR(8) PRIMARY KEY,
+    cid CHAR(2) NOT NULL,
+    bid VARCHAR(4),
+    pname VARCHAR(20) NOT NULL UNIQUE,
+    price NUMERIC(8,2) CHECK(price &gt;= 0),
+    qty INT CHECK(qty &gt;= 0),
+    FOREIGN KEY(cid) REFERENCES pcate(cid)
+);
+
+CREATE TABLE pstat (
+    odate DATE DEFAULT CURRENT_DATE,
+    pid VARCHAR(8) NOT NULL,
+    bfreq INT CHECK(bfreq &gt;= 0),
+    damt NUMERIC(12,2) CHECK(damt &gt;= 0),
+    dnum INT CHECK(dnum &gt;= 0),
+    dqty INT CHECK(dqty &gt;= 0),
+    PRIMARY KEY(odate, pid),
+    FOREIGN KEY(pid) REFERENCES product(pid)
+);</code></pre></li><li>修改表结构：<pre><code class="language-sql">ALTER TABLE pcate ADD COLUMN memo TEXT;          -- 增加列
+ALTER TABLE pcate ALTER COLUMN memo TYPE VARCHAR(40); -- 修改列类型
+ALTER TABLE pcate DROP COLUMN memo;             -- 删除列</code></pre></li><li>删除表：<code>DROP TABLE pstat;</code>（表结构和数据都删除）。</li><li>注意：<code>DELETE</code> 是删除行，表还在；<code>DROP TABLE</code> 是删除整张表。</li></ul>
+<p><strong>3. 插入、修改、删除数据</strong></p>
+<ul><li><strong>插入</strong>：<pre><code class="language-sql">INSERT INTO 表名 VALUES (值1, 值2, …);
+INSERT INTO 表名 (列1, 列2, …) VALUES (值1, 值2, …);</code></pre><ul><li>省略列名时，值的顺序必须与建表时的列顺序一致，且每列都要给值；</li><li>指定列名时可只插入部分列，但<strong>主码和非空列必须给值</strong>。</li><li>例：<code>INSERT INTO pcate VALUES('1','电子数码');</code></li><li>例：<code>INSERT INTO product(pid,pname,cid,bid,price,qty) VALUES('330','商品5-1','5','400',5118.14,10);</code></li></ul></li><li><strong>修改</strong>：<pre><code class="language-sql">UPDATE 表名 SET 列名 = 新值或表达式 [WHERE 条件];</code></pre><ul><li>无 WHERE 修改<strong>所有行</strong>；例：<code>UPDATE product SET qty = qty - 1;</code></li><li>有 WHERE 只修改满足条件的行；例：<code>UPDATE product SET qty = qty - 1 WHERE pid = '330';</code></li></ul></li><li><strong>删除</strong>：<pre><code class="language-sql">DELETE FROM 表名 [WHERE 条件];</code></pre><ul><li>无 WHERE 删除<strong>所有行</strong>，表结构保留；例：<code>DELETE FROM product;</code></li><li>例：<code>DELETE FROM product WHERE qty &lt; 10;</code></li></ul></li></ul>
+<p><strong>4. 数据导入/导出（PostgreSQL）</strong></p>
+<ul><li>将 CSV 导入表：准备 CSV（注意编码 UTF-8/GBK 与分隔符），pgAdmin 右键表 → 导入/导出数据 → 选择导入、文件、格式、编码、是否含表头。</li><li>导出：右键表 → 导入/导出数据 → 导出；可选择部分字段/全部字段，格式 CSV 等。</li><li>若导入乱码，用记事本打开 CSV → 另存为 → 选择匹配编码（如 UTF-8）；若第一行是列名，勾选“表头”。</li></ul>
+<h3 id="sec-31">4.5 SELECT 查询（核心）</h3>
+<p><strong>1. 基本语法</strong></p>
+<pre><code class="language-sql">SELECT [DISTINCT] 列或表达式 [AS 别名], …
+FROM 表名或子查询 [JOIN …]
+[WHERE 行筛选条件]
+[GROUP BY 分组列]
+[HAVING 组筛选条件]
+[ORDER BY 排序列 [ASC|DESC], …]
+[LIMIT 行数];</code></pre>
+<ul><li><strong>子句顺序不能变</strong>；SELECT、FROM 必须有；其余可选（按需）。</li><li>逻辑执行顺序（理解用）：FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT。</li><li><code>SELECT *</code> 表示所有列；<code>DISTINCT</code> 对结果行去重；表达式可计算、可起别名（<code>AS</code> 可省略，用空格，但建议写 AS）。</li><li>查询结果是临时二维表，不保存在数据库中。</li><li>例：<ul><li><code>SELECT pid, pname FROM product;</code></li><li><code>SELECT * FROM product;</code></li><li><code>SELECT DISTINCT cid FROM product;</code></li><li><code>SELECT pid, pname, price * qty AS item_value FROM product;</code></li></ul></li></ul>
+<p><strong>2. WHERE 条件运算符</strong></p>
+<table><thead><tr><th>运算符</th><th>含义</th><th>例</th></tr></thead><tbody>
+<tr><td><code>=、&lt;&gt;、!=、&gt;、&lt;、&gt;=、&lt;=</code></td><td>比较</td><td><code>qty &gt; 1000</code>、<code>pid = '330'</code></td></tr>
+<tr><td><code>BETWEEN a AND b</code></td><td>在 [a,b] 内，含端点</td><td><code>qty BETWEEN 100 AND 1000</code></td></tr>
+<tr><td><code>IN (…)</code> / <code>NOT IN (…)</code></td><td>在/不在集合中</td><td><code>cid IN ('1','5','10')</code></td></tr>
+<tr><td><code>LIKE '模板'</code> / <code>NOT LIKE</code></td><td>模糊匹配</td><td><code>bid LIKE '4%'</code>、<code>bid LIKE '4_'</code></td></tr>
+<tr><td><code>IS NULL</code> / <code>IS NOT NULL</code></td><td>是否为空</td><td><code>bid IS NULL</code></td></tr>
+<tr><td><code>AND、OR、NOT</code></td><td>逻辑与/或/非</td><td><code>qty &lt; 10 AND cid = '1'</code></td></tr>
+</tbody></table>
+<ul><li><code>%</code> 匹配任意多个字符；<code>_</code> 匹配任意<strong>一个</strong>字符；<code>LIKE '4_'</code> 表示以 4 开头且总共 2 位。</li><li>判断 NULL 必须用 <code>IS NULL</code>/<code>IS NOT NULL</code>，不能写 <code>= NULL</code>。</li><li>字符串常量用单引号；数字不加引号；日期按数据库格式。</li><li>例：<ul><li>属于 1 大类：<code>SELECT * FROM product WHERE cid = '1';</code></li><li>库存 10~50 且属于 1 大类：<code>SELECT pid,pname,qty FROM product WHERE qty BETWEEN 10 AND 50 AND cid = '1';</code></li><li>属于 4 或 5 大类：<code>WHERE cid = '4' OR cid = '5'</code> 或 <code>WHERE cid IN ('4','5')</code></li><li>没有品牌：<code>WHERE bid IS NULL</code></li><li>品牌以 4 开头：<code>WHERE bid LIKE '4%'</code></li></ul></li></ul>
+<p><strong>3. 统计汇总函数</strong></p>
+<ul><li><code>AVG(列)</code>、<code>SUM(列)</code>、<code>COUNT(列)</code>、<code>MAX(列)</code>、<code>MIN(列)</code>；可加 <code>DISTINCT</code>。</li><li><code>COUNT(*)</code> 统计行数；<code>COUNT(列)</code> 只统计该列<strong>非 NULL</strong> 的行数；<code>COUNT(DISTINCT 列)</code> 去重计数。</li><li>AVG/SUM/MAX/MIN 忽略 NULL；AVG 分母是非 NULL 的个数。</li><li>例：<ul><li>4 大类商品种类数：<code>SELECT COUNT(*) FROM product WHERE cid = '4';</code></li><li>4 大类涉及品牌数：<code>SELECT COUNT(DISTINCT bid) FROM product WHERE cid = '4';</code></li><li>2022-10-10 成交总额、总笔数：<code>SELECT SUM(damt) AS sum_amt, SUM(dnum) AS sum_num FROM pstat WHERE odate = '2022-10-10'::date;</code></li><li>2022 年 10 月：<code>WHERE TO_CHAR(odate,'YYYY-MM') = '2022-10'</code>。</li></ul></li><li><strong>SELECT 中只能出现分组列和聚合函数</strong>（严格 SQL）；不能既查 <code>pid</code> 又不按 <code>pid</code> 分组。</li></ul>
+<p><strong>4. 分组与筛选</strong></p>
+<ul><li><code>GROUP BY 列</code>：把该列值相同的行分为一组；通常配合聚合函数。</li><li><code>HAVING</code>：对分组后的结果筛选；<strong>HAVING 中可用聚合函数</strong>；<code>WHERE</code> 在分组前筛选行，不能用聚合函数。</li><li>例：<ul><li>每个大类商品种类数：<code>SELECT cid, COUNT(*) FROM product GROUP BY cid;</code></li><li>每个商品总成交额、总笔数、总件数：<code>SELECT pid, SUM(damt) AS 总成交额, SUM(dnum) AS 总成交笔数, SUM(dqty) AS 总成交件数 FROM pstat GROUP BY pid;</code></li><li>日总成交额 &gt;100 万：<code>SELECT odate, SUM(damt) AS 总成交额 FROM pstat GROUP BY odate HAVING SUM(damt) &gt; 1000000;</code></li><li>月总成交额 &gt;500 万：<code>SELECT TO_CHAR(odate,'YYYY-MM') AS 月份, SUM(damt) FROM pstat GROUP BY TO_CHAR(odate,'YYYY-MM') HAVING SUM(damt) &gt; 5000000;</code></li><li>每个城市客户数：<code>SELECT cust_city, COUNT(*) FROM customer GROUP BY cust_city;</code></li><li>总存款 &gt;20 万的客户：<code>SELECT cust_id, SUM(balance) FROM account GROUP BY cust_id HAVING SUM(balance) &gt; 200000;</code></li></ul></li><li><strong>WHERE vs HAVING</strong>：先 WHERE 过滤行，再 GROUP BY 分组，再 HAVING 过滤组；不要用 WHERE 过滤 SUM/COUNT。</li></ul>
+<p><strong>5. 排序与限制行数</strong></p>
+<ul><li><code>ORDER BY 列 [ASC|DESC], 列2 [ASC|DESC]</code>；缺省 ASC；可多个排序键；可使用 SELECT 中的别名。</li><li><code>LIMIT n</code>：只取结果前 n 行（PostgreSQL/SQLite）；常与 ORDER BY 搭配取“前几名/最低/最高”。</li><li>例：<ul><li>按大类、商品编码升序：<code>SELECT * FROM product ORDER BY cid, pid;</code></li><li>按平均库存从高到低：<code>SELECT cid, AVG(qty) AS avg_qty FROM product GROUP BY cid ORDER BY avg_qty DESC;</code></li><li>库存最低前 5：<code>SELECT * FROM product ORDER BY qty ASC LIMIT 5;</code></li><li>按余额降序：<code>ORDER BY balance DESC</code>。</li></ul></li><li>注意：<code>ORDER BY</code> 一定要在 <code>LIMIT</code> 前；<code>LIMIT</code> 是最后子句。</li></ul>
+<p><strong>6. 多表连接查询</strong></p>
+<ul><li>内连接写法：<pre><code class="language-sql">-- 1) ON：显式指定条件
+SELECT pid, pname, cname
+FROM product JOIN pcate ON product.cid = pcate.cid
+WHERE qty &lt; 10;
+
+-- 2) USING：同名字段等值连接，结果中同名字段只保留一份
+SELECT pid, pname, cname
+FROM product JOIN pcate USING(cid)
+WHERE qty &lt; 10;
+
+-- 3) NATURAL JOIN：所有同名字段等值连接
+SELECT pid, pname, cname
+FROM product NATURAL JOIN pcate
+WHERE qty &lt; 10;
+
+-- 4) 旧式：FROM 多表 + WHERE 连接条件
+SELECT pid, pname, cname
+FROM product, pcate
+WHERE qty &lt; 10 AND product.cid = pcate.cid;</code></pre></li><li>表别名：<code>FROM product p JOIN pcate c ON p.cid = c.cid</code>；别名可省略 AS。</li><li>同名字段必须加表名/别名限定，如 <code>product.cid</code>、<code>pcate.cid</code>；只写 <code>cid</code> 可能“列名歧义”（ambiguous）。</li><li><strong>ON 条件中不要写未限定的同名公共列</strong>；如 <code>ON(eno)</code> 两表都有 <code>eno</code> 会歧义；用 <code>ON employ.eno = salary.eno</code> 或 <code>USING(eno)</code>。模拟题答案 D 即此陷阱。</li><li>外连接：<code>LEFT JOIN</code>、<code>RIGHT JOIN</code>、<code>FULL JOIN</code>；内连接只保留匹配行，外连接保留一侧/两侧不匹配行（补 NULL）。</li><li>多表连接示例（客户/账户数据库）：<pre><code class="language-sql">SELECT cust_name, deposit.*
+FROM (customer NATURAL JOIN account) JOIN deposit USING(account_no)
+WHERE customer.cust_id = '110102196901033457'
+ORDER BY oper_date DESC;</code></pre></li><li>分组 + 连接：<pre><code class="language-sql">SELECT pid, pname, SUM(damt) AS sum_amt
+FROM product NATURAL JOIN pstat
+WHERE TO_CHAR(odate,'YYYY') = '2022'
+GROUP BY pid, pname
+ORDER BY sum_amt DESC;</code></pre></li><li>连接后统计某类：<code>SELECT cid, COUNT(*) ...</code> 注意 <code>cid</code> 可能来自两表，需限定；自然连接后只保留一份。</li></ul>
+<p><strong>7. 嵌套查询（子查询）</strong></p>
+<ul><li>子查询可出现在：WHERE、FROM、HAVING；必须用括号括起。</li><li><strong>IN / NOT IN</strong>：子查询返回一列多行：<pre><code class="language-sql">-- 从未被浏览或销售的商品
+SELECT * FROM product
+WHERE pid NOT IN (SELECT DISTINCT pid FROM pstat);</code></pre></li><li><strong>标量子查询</strong>：子查询返回一行一列，可用于 <code>=、&gt;、&lt;</code>：<pre><code class="language-sql">-- 库存最大的商品
+SELECT pid, pname, qty FROM product
+WHERE qty = (SELECT MAX(qty) FROM product);</code></pre></li><li><strong>FROM 子句中的派生表</strong>：子查询作为临时表，必须起别名：<pre><code class="language-sql">-- 2022 年各商品成交总额的平均值
+SELECT AVG(sum_amt)
+FROM (
+    SELECT pid, SUM(damt) AS sum_amt
+    FROM pstat
+    WHERE TO_CHAR(odate,'YYYY') = '2022'
+    GROUP BY pid
+) AS item_sum;</code></pre></li><li><strong>HAVING 标量子查询</strong>：<code>... GROUP BY ... HAVING SUM(damt) &gt; (SELECT ...)</code>。</li><li><strong>NOT IN 与 NULL 陷阱</strong>：如果子查询结果包含 NULL，<code>NOT IN</code> 可能一行都查不到；可加 <code>WHERE pid IS NOT NULL</code> 或用 <code>NOT EXISTS</code>（了解）。</li><li>相关子查询/EXISTS 不是课程重点，但知道 <code>EXISTS</code> 判断子查询是否返回行。</li></ul>
+<p><strong>8. PostgreSQL 与 SQLite 课程差异</strong></p>
+<table><thead><tr><th>事项</th><th>PostgreSQL（课件）</th><th>SQLite（课程 PDF）</th></tr></thead><tbody>
+<tr><td>当前日期</td><td><code>CURRENT_DATE</code></td><td><code>date('now')</code></td></tr>
+<tr><td>日期转字符串</td><td><code>TO_CHAR(odate,'YYYY-MM')</code></td><td><code>strftime</code>/<code>substr</code>（课程多用 <code>substr</code>）</td></tr>
+<tr><td>字符串转日期</td><td><code>'2022-10-10'::date</code></td><td><code>date('2022-10-10')</code></td></tr>
+<tr><td>日期比较</td><td><code>odate = '...'::date</code></td><td><code>date(build_date) &lt; date('2018-05-01')</code></td></tr>
+<tr><td>截取字符串</td><td><code>SUBSTRING(s,pos,len)</code>/<code>SUBSTR</code></td><td><code>substr(cust_id,11,2)</code></td></tr>
+<tr><td>限行</td><td><code>LIMIT n</code></td><td><code>LIMIT n</code></td></tr>
+<tr><td>自然连接重复列</td><td>同名属性保留一份</td><td>课程 PDF 注明“SQLite 自然连接结果中未取消字段重复”</td></tr>
+</tbody></table>
+<ul><li>复习以 PostgreSQL 课件为主，SQLite 语法也需认识；做题按题目所用数据库方言判断。</li><li>例：SQLite 查生日在 10 月：<code>SELECT cust_id,cust_name FROM customer WHERE substr(cust_id,11,2)='10';</code></li><li>例：SQLite 查 2018-05-01 前开户：<code>WHERE date(build_date) &lt; date('2018-05-01')</code>。</li></ul>
+<h3 id="sec-32">4.6 数据库必杀陷阱（考前逐条看）</h3>
+<ol><li><strong>E-R 模型是概念模型</strong>，不是 DBMS 支持的数据模型；层次/网状/关系才是 DBMS 数据模型。</li><li><strong>实体完整性</strong>只针对主码（候选码）：非空且唯一；普通属性 NOT NULL 属于<strong>用户自定义完整性</strong>。</li><li><strong>外码可以为空</strong>，或取被参照主码的值；外码约束必须放表级。</li><li><strong>候选码可有多个，主码只能有一个</strong>；主码从候选码中选。</li><li><strong>选择是选行（横向），投影是选列（纵向）</strong>；连接是横向拼接；关系运算结果仍是关系。</li><li><strong>等值连接保留重复列；自然连接去掉重复同名属性</strong>（关系模型/PostgreSQL；SQLite 课件注未取消重复）。</li><li><strong>SQL 子句顺序</strong>：SELECT、FROM、WHERE、GROUP BY、HAVING、ORDER BY、LIMIT；不能颠倒。</li><li><strong>WHERE 过滤行，HAVING 过滤组</strong>；聚合函数不能放 WHERE，应放 HAVING 或 SELECT。</li><li><strong>GROUP BY 后 SELECT 只能有分组列和聚合函数</strong>；不能裸写非分组列。</li><li><strong>COUNT(*) 计行数，COUNT(列) 不计 NULL</strong>；AVG/SUM 忽略 NULL；<code>COUNT(DISTINCT 列)</code> 去重。</li><li><strong>LIKE 的 % 和 _</strong>；NULL 用 <code>IS NULL</code>，不能用 <code>= NULL</code>。</li><li><strong>INSERT 省略列名必须按表定义顺序给全值</strong>；部分插入必须列主码/非空列。</li><li><strong>UPDATE/DELETE 没有 WHERE 会影响全部行</strong>；DELETE 只删行，DROP TABLE 删表。</li><li><strong>ALTER 改结构，UPDATE 改数据</strong>；<code>ALTER TABLE ... ADD COLUMN</code>、<code>ALTER COLUMN ... TYPE</code>、<code>DROP COLUMN</code>。</li><li><strong>JOIN ... ON 中公共列要限定</strong>；<code>ON(eno)</code> 可能歧义；用 <code>USING(eno)</code> 或 <code>ON a.eno=b.eno</code>。</li><li><strong>NATURAL JOIN 会在所有同名字段上连接</strong>，可能不是你想要的条件；有无关同名列时用 ON/USING。</li><li><strong>SELECT 别名可在 ORDER BY 使用</strong>；不要在 WHERE 中引用 SELECT 别名；GROUP BY 用分组表达式或列名。</li><li><strong>NOT IN 子查询含 NULL 可能为空</strong>；用 <code>IS NOT NULL</code> 或 NOT EXISTS 避免。</li><li><strong>日期比较要转日期</strong>：PostgreSQL <code>'2022-10-10'::date</code>；字符串直接比较可能按文本。</li><li><strong>SQL 关键字不区分大小写，但字符串大小写敏感</strong>；字符串用单引号；中文引号、中文逗号会导致语法错误。</li><li><strong>LIMIT 放最后</strong>；取前几名必须先 ORDER BY。</li><li><strong>自然连接后同名列只保留一份，直接写 cid 可能不歧义；但 ON 连接后两表都有 cid，需限定</strong>。</li><li><strong>投影去重</strong>：<code>SELECT DISTINCT cid</code> 才能去重；单纯投影不会自动去重（关系代数投影会去重，SQL 要 DISTINCT）。</li><li><strong><code>SELECT *</code> 在多表连接中会返回两表所有列</strong>，可能出现重复列；按题目要求选择列。</li><li><strong>字符类型长度</strong>：<code>CHAR(n)</code> 定长可能补空格；<code>VARCHAR(n)</code> 变长；<code>NUMERIC(M,N)</code> 的 M 是总位数（含小数）。</li></ol>
+<hr>
+<h2 id="sec-33">5. 典型例题 30 道（按章节，先做后看答案）</h2>
+<blockquote><p>用法：先遮住每题下的“答案”，独立做；对完答案只读解析中的关键词。题前答案速查表适合二刷核对。</p></blockquote>
+<p><strong>答案速查（做完再看）</strong></p>
+<table><thead><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th></tr></thead><tbody>
+<tr><td>A</td><td>B</td><td>A</td><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td><td>C</td><td>B</td><td>B</td><td>C</td><td>B</td><td>B</td><td>B</td></tr>
+</tbody></table>
+<table><thead><tr><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th></tr></thead><tbody>
+<tr><td>C</td><td>B</td><td>C</td><td>B</td><td>B</td><td>C</td><td>B</td><td>B</td><td>A</td><td>C</td><td>D</td><td>B</td><td>C</td><td>A</td><td>B</td></tr>
+</tbody></table>
+<h3 id="sec-34">5.1 计算机基础（1—8）</h3>
+<p><strong>1.</strong> 世界上第一台电子数字计算机是（ ）。<br>A. ENIAC<br>B. EDVAC<br>C. EDSAC<br>D. UNIVAC<br><strong>答案：A。</strong> 解析：ENIAC 于 1946 年问世，是课程口径下的第一台电子数字计算机；EDSAC 是早期存储程序计算机。</p>
+<p><strong>2.</strong> 计算机四代划分的主要依据是（ ）。<br>A. 操作系统<br>B. 电子元器件<br>C. 软件<br>D. 运算速度<br><strong>答案：B。</strong> 解析：四代依次为电子管 → 晶体管 → 中小规模集成电路 → 大规模/超大规模集成电路。</p>
+<p><strong>3.</strong> 冯·诺依曼体系结构计算机的基本工作原则是（ ）。<br>A. 存储程序、程序控制<br>B. 分时操作、资源共享<br>C. 并行处理、流水线<br>D. 虚拟存储、按需调页<br><strong>答案：A。</strong> 解析：冯·诺依曼结构的核心是“存储程序、程序控制”，二进制是数据表示基础。</p>
+<p><strong>4.</strong> CPU 主要由（ ）组成。<br>A. 运算器和存储器<br>B. 运算器和控制器<br>C. 控制器和内存<br>D. 内存和外存<br><strong>答案：B。</strong> 解析：CPU = 运算器 + 控制器；存储器是独立部件。</p>
+<p><strong>5.</strong> 1KB 等于（ ）。<br>A. 1000B<br>B. 1024B<br>C. 512B<br>D. 2048B<br><strong>答案：B。</strong> 解析：1KB=1024B，1MB=1024KB，1GB=1024MB，1TB=1024GB。</p>
+<p><strong>6.</strong> 字符 <code>'a'</code> 的 ASCII 码十进制值是（ ）。<br>A. 65<br>B. 97<br>C. 48<br>D. 32<br><strong>答案：B。</strong> 解析：<code>'A'</code>=65，<code>'a'</code>=97，<code>'0'</code>=48；小写字母比对应大写字母大 32。</p>
+<p><strong>7.</strong> 一个 16×16 点阵汉字占用的存储空间是（ ）。<br>A. 16B<br>B. 32B<br>C. 64B<br>D. 256B<br><strong>答案：B。</strong> 解析：16×16 bit = 256 bit = 32B。</p>
+<p><strong>8.</strong> 二进制数 101101 转换为十进制是（ ）。<br>A. 43<br>B. 45<br>C. 46<br>D. 53<br><strong>答案：B。</strong> 解析：1×32+0×16+1×8+1×4+0×2+1×1=45。</p>
+<h3 id="sec-35">5.2 操作系统（9—13）</h3>
+<p><strong>9.</strong> Windows 文件名中不能使用的字符是（ ）。<br>A. <code>_</code><br>B. <code>-</code><br>C. <code>?</code><br>D. <code>#</code><br><strong>答案：C。</strong> 解析：Windows 文件名禁用 <code>\ / : * ? " &lt; &gt; |</code>；<code>?</code> 不能用。</p>
+<p><strong>10.</strong> 在同一盘符内，按住 Ctrl 键把文件拖到另一文件夹，结果是（ ）。<br>A. 移动<br>B. 复制<br>C. 删除<br>D. 重命名<br><strong>答案：B。</strong> 解析：同盘直接拖=移动，Ctrl+拖=复制；跨盘直接拖=复制，Shift+拖=移动。</p>
+<p><strong>11.</strong> 在 Windows 中，按（ ）可把文件永久删除而不放入回收站。<br>A. Delete<br>B. Shift+Delete<br>C. Ctrl+Delete<br>D. Alt+Delete<br><strong>答案：B。</strong> 解析：Shift+Delete 跳过回收站；普通 Delete 默认先进入回收站。</p>
+<p><strong>12.</strong> Linux 中递归且强制删除目录 <code>dir</code> 的命令是（ ）。<br>A. <code>rmdir dir</code><br>B. <code>rm -r dir</code><br>C. <code>rm -rf dir</code><br>D. <code>del dir</code><br><strong>答案：C。</strong> 解析：<code>-r</code> 递归，<code>-f</code> 强制；<code>rmdir</code> 只能删除空目录。</p>
+<p><strong>13.</strong> vi 编辑器启动后默认处于（ ）。<br>A. 插入模式<br>B. 命令模式<br>C. 末行模式<br>D. 编辑模式<br><strong>答案：B。</strong> 解析：vi 默认命令模式；按 <code>i</code> 进入插入模式，按 <code>:</code> 进入末行模式。</p>
+<h3 id="sec-36">5.3 WPS 表格（14—25）</h3>
+<p><strong>14.</strong> WPS 表格工作簿的默认扩展名是（ ）。<br>A. .xlsx<br>B. .et<br>C. .docx<br>D. .wps<br><strong>答案：B。</strong> 解析：WPS 表格默认 <code>.et</code>；<code>.xlsx</code> 是 Excel 工作簿格式，WPS 也能打开和另存。</p>
+<p><strong>15.</strong> WPS 表格工作表的最大行数和最大列数分别是（ ）。<br>A. 65536 行、256 列<br>B. 1048576 行、16384 列<br>C. 1048576 行、256 列<br>D. 65536 行、16384 列<br><strong>答案：B。</strong> 解析：1048576 行 × 16384 列，最后一列是 XFD（第 16384 列）。</p>
+<p><strong>16.</strong> WPS 表格中，标准公式必须以（ ）开头。<br>A. <code>+</code><br>B. <code>-</code><br>C. <code>=</code><br>D. <code>@</code><br><strong>答案：C。</strong> 解析：公式以 <code>=</code> 开头，后接表达式；考试按“<code>=</code> 开头”作答。</p>
+<p><strong>17.</strong> 将公式 <code>=A$1</code> 向右复制到相邻列，引用变化为（ ）。<br>A. 列标 A 和行号 1 都不变<br>B. 列标 A 变，行号 1 不变<br>C. 列标 A 不变，行号 1 变<br>D. 列标 A 和行号 1 都变<br><strong>答案：B。</strong> 解析：<code>$1</code> 锁行，A 是相对列；向右复制时 A→B，行号 1 不变。</p>
+<p><strong>18.</strong> <code>=COUNTA(1,2,3,"苹果")</code> 的结果是（ ）。<br>A. 2<br>B. 3<br>C. 4<br>D. 5<br><strong>答案：C。</strong> 解析：COUNTA 统计非空项；4 个参数都非空，结果为 4。</p>
+<p><strong>19.</strong> 使用 RANK 函数时，第三参数为 1，表示（ ）。<br>A. 降序，最大值第 1<br>B. 升序，最小值第 1<br>C. 降序，最小值第 1<br>D. 升序，最大值第 1<br><strong>答案：B。</strong> 解析：RANK 第三参数省略或 0=降序，1=升序；升序时最小值排第 1。</p>
+<p><strong>20.</strong> <code>=SUMIF(B2:B10,"&gt;=60")</code> 的含义是（ ）。<br>A. 统计 B2:B10 中大于 60 的个数<br>B. 对 B2:B10 中大于等于 60 的数求和<br>C. 求 B2:B10 的平均值<br>D. 求 B2:B10 的最大值<br><strong>答案：B。</strong> 解析：SUMIF 省略第三参数时，求和区域就是条件区域；<code>"&gt;=60"</code> 是条件文本。</p>
+<p><strong>21.</strong> SUMIFS 函数的第一个参数是（ ）。<br>A. 条件区域<br>B. 条件<br>C. 求和区域<br>D. 工作表名<br><strong>答案：C。</strong> 解析：SUMIFS(求和区域, 条件区域1, 条件1, …)，先写求和区域。</p>
+<p><strong>22.</strong> VLOOKUP 第四参数为 FALSE 或 0 时，表示（ ）。<br>A. 近似匹配<br>B. 精确匹配<br>C. 升序匹配<br>D. 降序匹配<br><strong>答案：B。</strong> 解析：FALSE/0=精确匹配；TRUE/省略=近似匹配，首列必须升序。</p>
+<p><strong>23.</strong> HLOOKUP 第四参数为 TRUE 或省略时，要求第二参数的首行（ ）。<br>A. 任意顺序<br>B. 升序<br>C. 降序<br>D. 必须为数字<br><strong>答案：B。</strong> 解析：HLOOKUP 近似匹配时，查找首行必须升序；精确匹配用 FALSE/0。</p>
+<p><strong>24.</strong> 高级筛选中，条件区域同一行内的多个条件之间是（ ）关系，不同行之间是（ ）关系。<br>A. 与；或<br>B. 或；与<br>C. 与；与<br>D. 或；或<br><strong>答案：A。</strong> 解析：同一行=AND（同时满足），不同行=OR（满足其一即可）；空单元格表示该列无限制。</p>
+<p><strong>25.</strong> 要显示各学院人数占总人数的比例，最合适的图表类型是（ ）。<br>A. 柱形图<br>B. 折线图<br>C. 饼图<br>D. 散点图<br><strong>答案：C。</strong> 解析：饼图看占比；柱形图看比较；折线图看趋势；散点图看相关性。</p>
+<h3 id="sec-37">5.4 数据库（26—30）</h3>
+<p><strong>26.</strong> 下列不属于 DBMS 直接支持的逻辑数据模型的是（ ）。<br>A. 层次模型<br>B. 网状模型<br>C. 关系模型<br>D. E-R 模型<br><strong>答案：D。</strong> 解析：DBMS 直接支持的逻辑数据模型主要有层次、网状、关系、面向对象；E-R 模型是概念模型，用于数据库设计。</p>
+<p><strong>27.</strong> 关系数据库中，实体完整性约束要求（ ）。<br>A. 外码不能为空<br>B. 主码不能为空且唯一<br>C. 所有属性不能为空<br>D. 外码必须唯一<br><strong>答案：B。</strong> 解析：实体完整性针对主码：非空且唯一；外码约束属于参照完整性。</p>
+<p><strong>28.</strong> SQL 中，对分组后的结果进行筛选的子句是（ ）。<br>A. WHERE<br>B. GROUP BY<br>C. HAVING<br>D. ORDER BY<br><strong>答案：C。</strong> 解析：WHERE 在分组前筛行；HAVING 在分组后筛组；ORDER BY 只排序。</p>
+<p><strong>29.</strong> SQL 中，<code>WHERE qty LIKE '4_'</code> 的含义是（ ）。<br>A. 以 4 开头且总长度为 2 的字符串<br>B. 包含 4 的字符串<br>C. 以 4 结尾的字符串<br>D. 以 4 开头的任意长度字符串<br><strong>答案：A。</strong> 解析：<code>_</code> 匹配任意一个字符，<code>%</code> 匹配任意多个字符；<code>'4_'</code> 即 4 后恰好一个字符。</p>
+<p><strong>30.</strong> SQL 中，要删除表中所有行但保留表结构，应使用（ ）。<br>A. <code>DROP TABLE 表名</code><br>B. <code>DELETE FROM 表名</code><br>C. <code>ALTER TABLE 表名 DROP COLUMN 列名</code><br>D. <code>CREATE TABLE 表名</code><br><strong>答案：B。</strong> 解析：<code>DELETE FROM 表名</code> 删除全部行但保留表；<code>DROP TABLE</code> 连表结构一起删除。</p>
+<blockquote><p>二刷只做错题；三刷只看“答案速查”和解析中的关键词。</p></blockquote>
+<hr>
+<h2 id="sec-38">6. 教师截图模拟题 10 题（原题级，必须全对）</h2>
+<blockquote><p>来源：<code>考试 (2)\考试\模拟题</code> 的 10 张截图，答案为截图中的“正确答案”。</p></blockquote>
+<p><strong>1.（原 36）在资源管理器中用鼠标拖动方法在同一盘符内复制文件时：</strong><br>A. 直接将源文件拖动到目标文件夹<br>B. 按住 Shift 键后再拖<br>C. 按住 Ctrl 键后再拖<br>D. 按住 Alt 键后再拖<br><strong>答案：C。</strong> 同盘直接拖=移动，<strong>Ctrl+拖=复制</strong>；跨盘直接拖=复制，Shift+拖=移动。</p>
+<p><strong>2.（原 29）在 WPS 表格中，需把 A 列 1000 行数据同时乘以 1.1，可行的方法是：</strong><br>A. 在旁边列写 <code>A*1.1</code><br>B. 在空单元格输入 1.1 → 复制该单元格 → 选中 A 列 → 选择性粘贴 → 乘<br>C. 用数据有效性<br>D. 用条件格式<br><strong>答案：B。</strong> 选择性粘贴的“乘”会把选中区域每个数与复制的数相乘；完成后可删除辅助单元格 1.1。数据有效性、条件格式都不能改值。</p>
+<p><strong>3.（原 24）下列 WPS 表格公式，计算结果为 FALSE 的是：</strong><br>A. <code>="ABCD"&gt;"ABC"</code><br>B. <code>=FALSE&gt;TRUE</code><br>C. <code>=1&lt;2</code><br>D. <code>="2020-10-15"&gt;"2020-10-1"</code><br><strong>答案：B。</strong> Excel/WPS 中 FALSE=0、TRUE=1，所以 <code>FALSE&gt;TRUE</code> 为 FALSE。文本比较按字符顺序，<code>"ABCD"&gt;"ABC"</code> 为 TRUE（前者是后者加字符）；<code>"2020-10-15"&gt;"2020-10-1"</code> 为 TRUE（后者是前者前缀，前者更长）；<code>1&lt;2</code> 为 TRUE。</p>
+<p><strong>4.（原 22）在 H2 单元格填公式，根据 H1 中的姓名计算该员工总收入。数据区域 B2:E12 为各项收入，A2:A12 为姓名，正确的是：</strong><br>A. <code>=SUM(INDEX(B2:E12,MATCH(H1,A2:A12,0),))</code><br>B. <code>=SUM(INDEX(B2:E12,MATCH(H1,A2:A12,0)))</code><br>C. <code>=SUM(B9:E9)</code><br>D. <code>=B9+C9+D9+E9</code><br><strong>答案：A。</strong> <code>MATCH(H1,A2:A12,0)</code> 精确找到姓名所在行；<code>INDEX(区域,行号,列号)</code> 的<strong>列号省略但保留占位逗号</strong>时返回整行，再用 SUM 汇总 B:E。B 连第三个参数的占位逗号都没有，WPS 中直接报错，无法返回整行；C、D 写死第 9 行，不能随 H1 动态变化。</p>
+<p><strong>5.（原 15）在 WPS 表格 HLOOKUP 函数的第四个参数为 TRUE 时，要求第二个参数指定的数据区域的首行：</strong><br>A. 不必排序<br>B. 必须按升序排列<br>C. 必须按降序排列<br>D. 其他说法都不对<br><strong>答案：B。</strong> TRUE/省略=近似匹配，查找首行必须升序；FALSE/0=精确匹配，不要求排序。</p>
+<p><strong>6. 在 WPS 表格中，完成任务“按每个学院、每个系统计学生人数”应使用：</strong><br>A. 数据简单筛选<br>B. 分类汇总<br>C. 数据高级筛选<br>D. 数据排序<br><strong>答案：B。</strong> 分类汇总是对已排序数据按分类字段做计数、求和、平均等汇总；“按学院、系”统计人数就是分类计数。操作前必须先按分类字段排序。</p>
+<p><strong>7. 高级筛选条件区域的标题为“地区、现价”，条件为：第 2 行“北京、&gt;10”，第 3 行“（地区空白）、&lt;=5”。其含义是：</strong><br>A. 北京地区现价大于 10 或者北京地区现价小于等于 5<br>B. 北京地区现价大于 10 或者所有地区现价小于等于 5<br>C. 北京地区现价大于 10 或者除北京之外的地区现价小于等于 5<br>D. 其他说法均不正确<br><strong>答案：B。</strong> 条件区域<strong>同一行是“与”、不同行是“或”</strong>；空白条件单元格表示该字段不限。因此第 2 行=(地区=北京 AND 现价&gt;10)，第 3 行=(现价&lt;=5，地区不限)，两行取 OR。</p>
+<p><strong>8.（原 8）以下不是数据库管理系统 DBMS 支持的数据模型的是：</strong><br>A. 层次模型<br>B. E-R 模型<br>C. 网状模型<br>D. 关系模型<br><strong>答案：B。</strong> E-R 模型是<strong>概念模型</strong>，用于面向现实世界建模；DBMS 支持的是层次、网状、关系、面向对象等数据模型。</p>
+<p><strong>9.（原 7）以下说法错误的是：</strong><br>A. 主码的取值必须唯一且非空<br>B. 一张二维表可以有多个候选码，但只能有一个主码<br>C. 二维表中某个属性不能取空值的约束属于实体完整性约束<br>D. 外码反映了二维表之间的数据引用（参照）关系<br><strong>答案：C。</strong> 实体完整性只约束<strong>主码/候选码</strong>“非空且唯一”；普通属性 NOT NULL 是<strong>用户自定义完整性</strong>，不是实体完整性。</p>
+<p><strong>10.（原 3）employ(eno,name,ID,department)、salary(eno,y_m,salary)。查询 2025 年 5 月“销售部”职工所有信息，SQL 命令中不会用到的是：</strong><br>A. <code>where y_m='202505' and department='销售部'</code><br>B. <code>from employ natural join salary</code><br>C. <code>select *</code><br>D. <code>from employ join salary on(eno)</code><br><strong>答案：D。</strong> 两表都有 <code>eno</code>，<code>ON(eno)</code> 中的 <code>eno</code> 未限定表名，产生<strong>列名歧义</strong>，应写 <code>ON employ.eno=salary.eno</code> 或 <code>USING(eno)</code>；A、B、C 均可正常工作（B 自然连接按同名 eno 连接，C 取全部列）。</p>
+<hr>
+<h2 id="sec-39">7. 高频判断 60 条（考前自测，逐条过）</h2>
+<blockquote><p>对打 √，错打 ×；错题立即回查对应章节。答案与一句话解析在每题末尾。</p></blockquote>
+<h3 id="sec-40">计算机基础（1—14）</h3>
+<ol><li>ENIAC 是第一台“存储程序”电子计算机。 <strong>×</strong> — ENIAC 1946 年、电子管、<strong>不能存储程序</strong>；存储程序是冯·诺依曼体系的核心。</li><li>计算机四代器件依次是电子管、晶体管、中小规模集成电路、大规模/超大规模集成电路。 <strong>√</strong></li><li>CPU 由运算器、控制器和内存储器组成。 <strong>×</strong> — CPU=运算器+控制器；主机=CPU+内存。</li><li>RAM 断电后信息丢失，ROM 断电后信息不丢失。 <strong>√</strong></li><li>外存中的数据可以直接送入 CPU 处理。 <strong>×</strong> — 必须先调入内存。</li><li>1KB=1000B。 <strong>×</strong> — 1024B。</li><li>标准 ASCII 码用 8 位二进制编码，共 256 个字符。 <strong>×</strong> — 7 位编码、128 个字符，存储占 1 字节。</li><li>'a' 的 ASCII 码是 97，'A' 是 65，小写字母比对应大写字母大 32。 <strong>√</strong></li><li>汉字国标码和机内码都占 2 字节。 <strong>√</strong></li><li>一个 16×16 点阵汉字占 32 字节。 <strong>√</strong> — 256 位 ÷ 8=32B。</li><li>二进制 101101 对应十进制 45。 <strong>√</strong> — 32+8+4+1=45。</li><li>字长是衡量存储容量的单位。 <strong>×</strong> — 字长是 CPU 一次能同时处理的二进制位数，不是存储单位。</li><li>计算机能直接执行机器语言，高级语言必须先翻译。 <strong>√</strong></li><li>编译程序产生目标程序，解释程序逐句解释、不产生目标程序。 <strong>√</strong></li></ol>
+<h3 id="sec-41">操作系统（15—24）</h3>
+<ol><li>操作系统是最核心的系统软件。 <strong>√</strong></li><li>Windows 文件名可以包含 <code>\ / : * ? " &lt; &gt; |</code>。 <strong>×</strong> — 这些字符不能出现在文件名中。</li><li>用 Delete 删除文件一定不进回收站。 <strong>×</strong> — 默认进回收站；<strong>Shift+Delete</strong> 才是永久删除。</li><li>同一盘符内直接拖动文件是复制，按住 Ctrl 拖动是移动。 <strong>×</strong> — 同盘直接拖=移动，Ctrl+拖=复制。</li><li>跨盘直接拖动文件是复制，按住 Shift 拖动是移动。 <strong>√</strong></li><li>Ctrl+C 是剪切。 <strong>×</strong> — Ctrl+C 复制，Ctrl+X 剪切。</li><li>Ctrl+Shift+Esc 可以直接打开任务管理器。 <strong>√</strong></li><li>对话框的大小可以随意改变。 <strong>×</strong> — 对话框一般不能改大小；窗口可以。</li><li>Linux 中 <code>rm -rf dir</code> 可以递归、强制删除目录及其中内容。 <strong>√</strong> — 有权限时；<code>-r</code> 递归，<code>-f</code> 强制。</li><li>vi 启动后默认进入插入模式。 <strong>×</strong> — 默认命令模式；按 i/a/o 进插入，Esc 回命令模式，<code>:wq</code> 保存退出，<code>:q!</code> 强制退出。</li></ol>
+<h3 id="sec-42">WPS 表格（25—46）</h3>
+<ol><li>WPS 工作簿默认扩展名是 .et；工作表最多 1048576 行 × 16384 列，最后一列是 XFD。 <strong>√</strong></li><li>公式必须以 <code>=</code> 开头；函数名不区分大小写。 <strong>√</strong></li><li><code>A$1</code> 锁列不锁行，<code>$A1</code> 锁行不锁列。 <strong>×</strong> — 反了：<code>A$1</code> 锁行，<code>$A1</code> 锁列。</li><li>相对引用在公式复制时会变化，绝对引用不变，混合引用只有被锁定的部分不变。 <strong>√</strong></li><li><code>=SUM(A1:A5)</code> 的作用是求平均值。 <strong>×</strong> — 求和；求平均用 AVERAGE。</li><li>COUNT 只统计数值单元格；COUNTA 统计非空单元格。 <strong>√</strong></li><li>RANK 第三参数为 0 或省略时降序排名，为非 0（常写 1）时升序排名。 <strong>√</strong></li><li>SUMIFS 的第一个参数是求和区域。 <strong>√</strong> — 语法 <code>SUMIFS(求和区域, 条件区域1, 条件1, …)</code>。</li><li>COUNTIF 的条件中带比较符号时必须加英文双引号，如 <code>"&gt;=60"</code>。 <strong>√</strong></li><li>VLOOKUP 第四参数为 TRUE 或省略时是近似匹配，要求查找区域首列升序；FALSE 或 0 是精确匹配。 <strong>√</strong></li><li>HLOOKUP 第四参数为 TRUE 时，要求数据区域首行升序。 <strong>√</strong></li><li>XLOOKUP 默认是精确匹配。 <strong>√</strong></li><li>INDEX 的行号或列号设为 0 时，可返回整列或整行。 <strong>√</strong></li><li>MATCH 函数返回匹配项的值。 <strong>×</strong> — 返回匹配项在区域中的<strong>位置（第几个）</strong>。</li><li>自动筛选会删除不符合条件的数据。 <strong>×</strong> — 只隐藏，不删除；删除重复项才会实际删除行。</li><li>高级筛选中，条件区域同一行是“与”，不同行是“或”；空白条件单元格表示该条件不限。 <strong>√</strong></li><li>分类汇总前必须先按分类字段排序。 <strong>√</strong></li><li>柱形图适合比较，折线图适合趋势，饼图适合占比，散点图适合看两个变量的关系。 <strong>√</strong></li><li>DATEDIF 的 "D" 求天数差，"M" 求月数差，"Y" 求年数差。 <strong>√</strong></li><li>DATE 函数返回日期，TODAY() 返回当前日期。 <strong>√</strong></li><li>FIND 区分大小写，找不到时返回 #VALUE!。 <strong>√</strong></li><li>条件格式只改变显示效果，不改变单元格的实际值。 <strong>√</strong></li></ol>
+<h3 id="sec-43">数据库（47—60）</h3>
+<ol><li>DBMS 是数据库系统的核心。 <strong>√</strong></li><li>E-R 模型是 DBMS 支持的数据模型。 <strong>×</strong> — E-R 是概念模型；层次、网状、关系等才是 DBMS 数据模型。</li><li>选择运算选行，投影运算选列，连接运算是横向拼接。 <strong>√</strong></li><li>自然连接会去掉同名的重复属性，等值连接可能保留重复列。 <strong>√</strong> — 按关系模型/PostgreSQL；SQLite 课件另注未取消重复，按题目方言判断。</li><li>实体完整性指主码非空且唯一；普通属性 NOT NULL 属于用户自定义完整性。 <strong>√</strong></li><li>外码可以为空，也可以等于被参照关系中某个主码的值；外码约束必须写在表级。 <strong>√</strong></li><li>SQL 中 CREATE/ALTER/DROP 属于 DDL，INSERT/UPDATE/DELETE 属于 DML。 <strong>√</strong></li><li>DELETE 删除行但保留表，DROP TABLE 删除整张表；ALTER 改结构，UPDATE 改数据。 <strong>√</strong></li><li>WHERE 在分组前过滤行，HAVING 在分组后过滤组；WHERE 中不能使用聚合函数。 <strong>√</strong></li><li>GROUP BY 后，SELECT 中只能出现分组列和聚合函数。 <strong>√</strong></li><li>COUNT(*) 统计行数（含 NULL），COUNT(列) 不统计 NULL，AVG/SUM 忽略 NULL。 <strong>√</strong></li><li>NOT IN 子查询的结果中包含 NULL 时，可能查不到任何行。 <strong>√</strong></li><li>LIKE 中 <code>%</code> 匹配任意多个字符，<code>_</code> 匹配一个字符；LIMIT 必须放在最后。 <strong>√</strong></li><li>SQL 关键字大小写不敏感，字符串比较大小写敏感；PostgreSQL 日期比较写成 <code>'2022-10-10'::date</code>。 <strong>√</strong></li></ol>
+<hr>
+<h2 id="sec-44">8. 机考执行清单（考前 10 分钟看这一页）</h2>
+<ol><li><strong>考试结构</strong>：50 道单选，每题 2 分，共 100 分，60 分钟；学习通机考，题库随机。<strong>50 题必须全部作答，不留空。</strong></li><li><strong>时间分配</strong>：平均每题 72 秒。第一遍 45 秒/题，会的直接选；不确定的标记，第二遍集中处理；最后 3 分钟查漏（确认没有空题）。</li><li><strong>分值优先级</strong>：WPS 44 分 &gt; 计算机基础 22 分 &gt; 数据库 18 分 &gt; 操作系统 16 分。WPS 和数据库是必须拿满的模块。</li><li><strong>公式检查四项</strong>：① 是否以 <code>=</code> 开头；② 逗号、括号、双引号是否全为英文半角；③ 区域是否该加 <code>$</code>；④ 文本条件是否加双引号（如 <code>"&gt;=60"</code>）。</li><li><strong>SQL 检查六项</strong>：① 子句顺序 SELECT→FROM→WHERE→GROUP BY→HAVING→ORDER BY→LIMIT；② 字符串用单引号；③ 多表连接是否写连接条件；④ 分组后 SELECT 是否只出现分组列/聚合函数；⑤ WHERE 中没有聚合函数；⑥ 语句末尾分号（单句可省略，写上更稳）。</li><li><strong>连接题</strong>：两表同名列必须加表名限定；<code>ON(eno)</code> 是错的；<code>USING(eno)</code>、<code>JOIN ... ON a.eno=b.eno</code>、<code>NATURAL JOIN</code>（仅当所有同名列都要连接）可用。</li><li><strong>函数题</strong>：VLOOKUP 首列、HLOOKUP 首行、XLOOKUP 默认精确；INDEX 第三参数留空需保留逗号；MATCH 返回位置；SUMIFS/COUNTIFS 条件成对、SUMIFS 求和区域在前。</li><li><strong>定义题警惕绝对词</strong>：选项含“所有、一定、必须、只能”先怀疑；但“主码必须非空唯一”“分类汇总前必须排序”“外码约束必须在表级”等教材原话是对的，按知识点判断，不靠绝对词硬蒙。</li><li><strong>电子资料使用</strong>：本文件可 Ctrl+F 搜索关键词，如“RANK”“HAVING”“外码”“分类汇总”“VLOOKUP”；考前在浏览器打开并保存书签。按考试要求只使用允许的电子资料，不打开通信/AI 工具，不与他人交流。</li><li><strong>最后底线</strong>：不留空；WPS 先保公式与操作，SQL 先保 SELECT/FROM/WHERE/GROUP BY；实在不会的题，用排除法去掉明显错误项再选。</li></ol>
+<hr>
+<h2 id="sec-45">9. 附录：大数据基础（课程第 5 章，<strong>不在本次考试范围</strong>，仅作资料库完整性保留）</h2>
+<blockquote><p>官方《期末测试范围》和分值分布只列第 1—4 章；本章时间不够可完全跳过。</p></blockquote>
+<p><strong>1. 定义与特征</strong></p>
+<ul><li>大数据：规模超过传统数据库软件工具获取、存储、管理、分析能力的数据集合。</li><li>4V：<strong>Volume（数据量大）、Variety（类型多）、Value（价值密度低）、Velocity（处理速度快）</strong>；课件另加 <strong>Veracity（准确性高）、Complexity（复杂性高）</strong>，共 6V。</li><li>容量：1B=8bit；1KB=1024B；1MB=1024KB；1GB=1024MB；1TB=1024GB；PB、EB、ZB、YB、BB、NB 依次 ×1024。<strong>课件第 5 页“1GB=1024KB”是笔误，正确为 1GB=1024MB。</strong></li></ul>
+<p><strong>2. 发展</strong></p>
+<ul><li>萌芽期 1980—2008：托夫勒《第三次浪潮》首次提出“大数据”一词；成长期 2009—2012；爆发期 2013—2015（2013“大数据元年”、2015 国务院《关于促进大数据发展的行动纲要》）；大规模应用期 2016 至今。</li></ul>
+<p><strong>3. 处理流程</strong></p>
+<ul><li><strong>采集</strong>：Web 数据、系统日志、数据库、感知设备（传感器/摄像头/智能终端）。</li><li><strong>预处理</strong>：数据清洗（去重、补缺失、处理异常、标准化/转换/验证）；数据集成（垂直、水平、混合）；数据转换（平滑、合计、泛化、规格化、属性构造）；数据消减（聚合、维度消减、压缩—无损/有损、数据块消减）。</li><li><strong>计算</strong>：批处理（有界、离线）、流计算（无界、实时）、图计算（关联关系）、查询分析计算。</li><li><strong>挖掘</strong>：从大量、不完全、有噪声、模糊、随机数据中提取事先未知但潜在有用的知识；核心算法：聚类、关联规则、决策树、支持向量机、随机森林。</li><li><strong>安全</strong>：采集汇聚、存储处理、共享使用安全；共享安全涉及保密、保护策略、权属。</li><li><strong>可视化</strong>：Matplotlib（Python 2D 绘图）、Seaborn（基于 Matplotlib）、Tableau（拖放）、ECharts（JavaScript 图表库）。</li></ul>
+<p><strong>4. Hadoop 核心</strong></p>
+<ul><li><strong>HDFS</strong>：分布式文件系统；<strong>NameNode</strong> 管理命名空间与文件块映射（元数据）；<strong>DataNode</strong> 存实际数据块，定期向 NameNode 发心跳。</li><li><strong>MapReduce</strong>：分布式计算模型，阶段 <strong>Map + Reduce</strong>；用户实现 map()/reduce()；M/S 架构，组件 JobClient、JobTracker、TaskTracker、Task。</li><li><strong>YARN</strong>：资源调度；组件 <strong>ResourceManager</strong>（全局资源管理分配）、<strong>NodeManager</strong>（单节点资源，汇报）、<strong>ApplicationMaster</strong>（应用管理、申请资源、监控任务）、<strong>Container</strong>（动态资源分配单位，不跨节点）。</li></ul>
+<p><strong>5. 实践</strong></p>
+<ul><li>Hive：把 HDFS 文件映射为表，用 HiveQL（类似 SQL）分析；<code>LOAD DATA INPATH ... INTO TABLE ...;</code>；示例：<code>SELECT COUNT(DISTINCT uid) FROM small;</code>。</li><li>Spark：<code>SparkSession.builder.appName(...).getOrCreate()</code>；<code>spark.read.format("csv").options(delimiter="\t").load(path)</code>；DataFrame 常用 <code>filter</code>、<code>groupBy</code>、<code>count</code>、<code>orderBy</code>、<code>dropDuplicates</code>、<code>withColumn</code>、<code>join</code>。</li></ul>
+<hr>
+<h2 id="sec-46">10. 资料索引（查漏用）</h2>
+<table><thead><tr><th>章节</th><th>内容</th><th>对应分值</th></tr></thead><tbody>
+<tr><td>第 0 章</td><td>必背数字、快捷键、秒杀结论</td><td>全模块</td></tr>
+<tr><td>第 1 章</td><td>计算机产生/四代/冯诺依曼、硬件软件、进制、编码、容量</td><td>22 分</td></tr>
+<tr><td>第 2 章</td><td>Windows 界面与操作、快捷键、文件管理；Linux 命令、vi</td><td>16 分</td></tr>
+<tr><td>第 3 章</td><td>WPS 基本概念、数据输入、公式引用、全部函数、数据分析、图表、保护</td><td>44 分</td></tr>
+<tr><td>第 4 章</td><td>数据库概念、E-R、关系模型、完整性、关系运算、SQL</td><td>18 分</td></tr>
+<tr><td>第 5 章</td><td>典型例题 30 道（按章节）</td><td>巩固</td></tr>
+<tr><td>第 6 章</td><td>教师截图模拟题 10 题</td><td>原题级</td></tr>
+<tr><td>第 7 章</td><td>高频判断 60 条</td><td>查漏</td></tr>
+<tr><td>第 8 章</td><td>机考执行清单</td><td>考前</td></tr>
+<tr><td>第 9 章</td><td>大数据基础（非范围）</td><td>保险</td></tr>
+<tr><td>第 10 章</td><td>本索引</td><td>—</td></tr>
+</tbody></table>
+</main>
+<script>
+(function () {
+  const input = document.getElementById('search-input');
+  if (!input) return;
+  const main = document.querySelector('main');
+  const status = document.getElementById('search-status');
+  const onlyMatches = document.getElementById('only-matches');
+  const toggleAnswers = document.getElementById('toggle-answers');
+  let hits = [];
+  let active = -1;
+  let timer = null;
+
+  function setupAnswerMode() {
+    function wrapFrom(el, startNode) {
+      const range = document.createRange();
+      range.setStartBefore(startNode);
+      range.setEndAfter(el.lastChild);
+      const span = document.createElement('span');
+      span.className = 'answer';
+      span.appendChild(range.extractContents());
+      el.appendChild(span);
+    }
+    main.querySelectorAll('p').forEach(function (p) {
+      const answerStrong = Array.from(p.querySelectorAll('strong')).find(function (s) {
+        return /^答案[:：]/.test(s.textContent.trim());
+      });
+      if (answerStrong) {
+        wrapFrom(p, answerStrong);
+      }
+    });
+    main.querySelectorAll('li').forEach(function (li) {
+      const marks = Array.from(li.querySelectorAll('strong'));
+      const answerMark = marks.find(function (s) {
+        return /^[√×]$/.test(s.textContent.trim());
+      });
+      if (answerMark) wrapFrom(li, answerMark);
+    });
+    const practice = Array.from(main.querySelectorAll('h2')).find(function (h) {
+      return h.textContent.trim().indexOf('5. 典型例题') === 0;
+    });
+    if (practice) {
+      let node = practice.nextElementSibling;
+      while (node && node.tagName !== 'H3') {
+        if (node.tagName === 'TABLE' || node.textContent.indexOf('答案速查') !== -1) {
+          node.classList.add('answer-key');
+        }
+        node = node.nextElementSibling;
+      }
+    }
+  }
+
+  function setAnswerMode(hidden) {
+    document.body.classList.toggle('hide-answers', hidden);
+    if (toggleAnswers) {
+      toggleAnswers.textContent = hidden ? '显示答案' : '隐藏答案';
+      toggleAnswers.setAttribute('aria-pressed', hidden ? 'true' : 'false');
+    }
+  }
+
+  function clearHighlights() {
+    main.querySelectorAll('mark.search-hit').forEach(function (mark) {
+      const parent = mark.parentNode;
+      parent.replaceChild(document.createTextNode(mark.textContent), mark);
+      parent.normalize();
+    });
+    hits = [];
+    active = -1;
+  }
+
+  function highlight(query) {
+    const q = query.toLowerCase();
+    const walker = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const el = node.parentElement;
+        if (!el || el.closest('.toc') || el.tagName === 'SCRIPT' || el.tagName === 'STYLE' || el.tagName === 'NOSCRIPT') {
+          return NodeFilter.FILTER_REJECT;
+        }
+        if (document.body.classList.contains('hide-answers') && el.closest('.answer, .answer-key')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      const text = node.nodeValue;
+      const lower = text.toLowerCase();
+      let idx = lower.indexOf(q);
+      if (idx === -1) return;
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      while (idx !== -1) {
+        if (idx > last) frag.appendChild(document.createTextNode(text.slice(last, idx)));
+        const mark = document.createElement('mark');
+        mark.className = 'search-hit';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        last = idx + q.length;
+        idx = lower.indexOf(q, last);
+      }
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+
+  function applyFilter(query) {
+    const only = onlyMatches.checked && query.length > 0;
+    Array.from(main.children).forEach(function (el) {
+      if (el.classList.contains('toc')) {
+        el.classList.toggle('search-hidden', only);
+        return;
+      }
+      if (!only) {
+        el.classList.remove('search-hidden');
+        return;
+      }
+      const text = (el.innerText || el.textContent).toLowerCase();
+      el.classList.toggle('search-hidden', text.indexOf(query.toLowerCase()) === -1);
+    });
+  }
+
+  function go(step) {
+    if (!hits.length) return;
+    active = (active + step + hits.length) % hits.length;
+    hits.forEach(function (h, i) { h.classList.toggle('active', i === active); });
+    hits[active].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    status.textContent = '第 ' + (active + 1) + ' / ' + hits.length + ' 处匹配';
+  }
+
+  function runSearch(scroll) {
+    clearHighlights();
+    const q = input.value.trim();
+    if (!q) {
+      applyFilter('');
+      status.textContent = 'Ctrl/⌘+K 聚焦搜索';
+      return;
+    }
+    highlight(q);
+    applyFilter(q);
+    hits = Array.from(main.querySelectorAll('mark.search-hit'));
+    if (!hits.length) {
+      status.textContent = '未找到：' + q;
+      return;
+    }
+    status.textContent = '共 ' + hits.length + ' 处匹配（Enter 跳转）';
+    if (scroll) go(1);
+  }
+
+  input.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { runSearch(false); }, 180);
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (!hits.length) { runSearch(true); } else { go(e.shiftKey ? -1 : 1); }
+    } else if (e.key === 'Escape') {
+      input.value = '';
+      runSearch(false);
+      input.blur();
+    }
+  });
+  document.getElementById('search-btn').addEventListener('click', function () { runSearch(true); });
+  document.getElementById('prev-btn').addEventListener('click', function () {
+    if (!hits.length) runSearch(false);
+    if (hits.length) go(-1);
+  });
+  document.getElementById('next-btn').addEventListener('click', function () {
+    if (!hits.length) runSearch(false);
+    if (hits.length) go(1);
+  });
+  document.getElementById('clear-btn').addEventListener('click', function () {
+    input.value = '';
+    runSearch(false);
+    input.focus();
+  });
+  onlyMatches.addEventListener('change', function () { runSearch(false); });
+  if (toggleAnswers) {
+    toggleAnswers.addEventListener('click', function () {
+      setAnswerMode(!document.body.classList.contains('hide-answers'));
+      if (input.value.trim()) runSearch(false);
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey && e.key.toLowerCase() === 'a' && !e.ctrlKey && !e.metaKey) {
+      e.preventDefault();
+      if (toggleAnswers) {
+        setAnswerMode(!document.body.classList.contains('hide-answers'));
+        if (input.value.trim()) runSearch(false);
+      }
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      input.focus();
+      input.select();
+    }
+  });
+  setupAnswerMode();
+})();
+</script>
+</body>
+</html>
