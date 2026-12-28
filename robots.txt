@@ -1,2 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
+
+Sitemap: https://99332198.github.io/dajiji-qimo/sitemap.xml
